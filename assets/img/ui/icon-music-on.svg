@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <title>Music On</title>
+  <path d="M18 34V13l20-4v21" fill="none" stroke="#1D3557" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="14" cy="35" r="5" fill="#1D3557"/>
+  <circle cx="34" cy="31" r="5" fill="#1D3557"/>
+</svg>

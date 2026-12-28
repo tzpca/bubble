@@ -1,0 +1,39 @@
+{
+  "backgrounds": [
+    {
+      "id": "sunlit-meadow",
+      "label": "Sunlit Meadow",
+      "src": "assets/backgrounds/bg-sunlit-meadow.svg",
+      "fallbackColor": "#DFF4FF",
+      "tone": "light"
+    },
+    {
+      "id": "twilight-pond",
+      "label": "Twilight Pond",
+      "src": "assets/backgrounds/bg-twilight-pond.svg",
+      "fallbackColor": "#3B4A7A",
+      "tone": "dark"
+    },
+    {
+      "id": "cozy-castle",
+      "label": "Cozy Castle",
+      "src": "assets/backgrounds/bg-cozy-castle.svg",
+      "fallbackColor": "#F3E6FF",
+      "tone": "light"
+    },
+    {
+      "id": "underwater-ocean",
+      "label": "Underwater Ocean",
+      "src": "assets/backgrounds/bg-underwater-ocean.svg",
+      "fallbackColor": "#BDEEFF",
+      "tone": "light"
+    },
+    {
+      "id": "starry-space",
+      "label": "Starry Space",
+      "src": "assets/backgrounds/bg-starry-space.svg",
+      "fallbackColor": "#1E2450",
+      "tone": "dark"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <title>Surprised Friendly Monster</title>
+  <g id="arms">
+    <ellipse cx="38" cy="102" rx="18" ry="13" transform="rotate(35 38 102)" fill="#9775FA" stroke="#1D3557" stroke-width="4.5"/>
+    <ellipse cx="218" cy="102" rx="18" ry="13" transform="rotate(-35 218 102)" fill="#9775FA" stroke="#1D3557" stroke-width="4.5"/>
+  </g>
+  <g id="body">
+    <rect x="46" y="48" width="164" height="178" rx="76" fill="#B18CFE" stroke="#1D3557" stroke-width="5"/>
+    <rect x="54" y="128" width="148" height="82" rx="34" fill="#FFFDF8" stroke="#E8E4F8" stroke-width="3"/>
+  </g>
+  <g id="face">
+    <circle cx="96" cy="86" r="19" fill="#FFFFFF" stroke="#1D3557" stroke-width="4"/>
+    <circle cx="160" cy="86" r="19" fill="#FFFFFF" stroke="#1D3557" stroke-width="4"/>
+    <circle cx="96" cy="86" r="8" fill="#1D3557"/>
+    <circle cx="160" cy="86" r="8" fill="#1D3557"/>
+    <circle cx="128" cy="112" r="10" fill="#FF7857" stroke="#1D3557" stroke-width="4"/>
+  </g>
+  <rect id="word-safe-zone" x="56.32" y="130.56" width="143.36" height="76.8" rx="18" fill="none" opacity="0"/>
+</svg>

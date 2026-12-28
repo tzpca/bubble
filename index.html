@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" type="image/svg+xml" href="assets/img/project-bubble-logo.svg">
+  <title>Project Bubble — Kids' Learning Hub</title>
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/hub.css">
+</head>
+<body>
+  <div class="sky-backdrop" aria-hidden="true">
+    <img src="assets/img/hub/hub-backdrop.svg" alt="">
+    <div class="ambient-bubble ab-1"></div>
+    <div class="ambient-bubble ab-2"></div>
+    <div class="ambient-bubble ab-3"></div>
+    <div class="ambient-bubble ab-4"></div>
+    <div class="ambient-bubble ab-5"></div>
+  </div>
+
+  <main class="hub-shell">
+    <header class="top-bar">
+      <div class="brand-logo">
+        <img src="assets/img/project-bubble-logo.svg" alt="Project Bubble" width="256" height="90">
+      </div>
+
+      <nav class="age-picker" aria-label="Choose age group">
+        <button class="age-btn" data-age="1-2" aria-pressed="false" type="button">
+          <span class="age-stars" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 2.4l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.2l-5.8 3.1 1.1-6.5L2.6 9.2l6.5-.9z"/></svg>
+          </span>
+          <span class="age-num">1–2</span>
+        </button>
+
+        <button class="age-btn" data-age="3-4" aria-pressed="false" type="button">
+          <span class="age-stars" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 2.4l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.2l-5.8 3.1 1.1-6.5L2.6 9.2l6.5-.9z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2.4l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.2l-5.8 3.1 1.1-6.5L2.6 9.2l6.5-.9z"/></svg>
+          </span>
+          <span class="age-num">3–4</span>
+        </button>
+
+        <button class="age-btn is-active" data-age="5-6" aria-pressed="true" type="button">
+          <span class="age-stars" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 2.4l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.2l-5.8 3.1 1.1-6.5L2.6 9.2l6.5-.9z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2.4l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.2l-5.8 3.1 1.1-6.5L2.6 9.2l6.5-.9z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2.4l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.2l-5.8 3.1 1.1-6.5L2.6 9.2l6.5-.9z"/></svg>
+          </span>
+          <span class="age-num">5–6</span>
+        </button>
+      </nav>
+
+      <button class="sound-btn" id="soundToggle" type="button" aria-pressed="true" aria-label="Toggle Sound">
+        <img id="soundIcon" class="sound-icon" src="assets/img/ui/icon-sound-on.svg" alt="" aria-hidden="true">
+        <span id="soundLabel">Sound On</span>
+      </button>
+    </header>
+
+    <section class="hero-card" aria-label="Featured Game: Bubble Pop">
+      <div class="hero-stage" id="heroStage">
+        <svg xmlns="http://www.w3.org/2000/svg" id="bubblePopSvg" viewBox="0 0 680 340" role="img" aria-label="Interactive floating bubbles illustration">
+          <defs>
+            <linearGradient id="rainbowArc1" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#FF9E9E" stop-opacity="0.34"/>
+              <stop offset="50%" stop-color="#FFE082" stop-opacity="0.34"/>
+              <stop offset="100%" stop-color="#9BE7FF" stop-opacity="0.34"/>
+            </linearGradient>
+            <radialGradient id="bBlue" cx="32%" cy="28%" r="70%">
+              <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.98"/>
+              <stop offset="38%" stop-color="#C8F0FF" stop-opacity="0.9"/>
+              <stop offset="78%" stop-color="#5AC8FA" stop-opacity="0.88"/>
+              <stop offset="100%" stop-color="#A69BFF" stop-opacity="0.92"/>
+            </radialGradient>
+            <radialGradient id="bPink" cx="32%" cy="28%" r="70%">
+              <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.98"/>
+              <stop offset="38%" stop-color="#FFE0F0" stop-opacity="0.9"/>
+              <stop offset="78%" stop-color="#FF8EC7" stop-opacity="0.88"/>
+              <stop offset="100%" stop-color="#FFAE70" stop-opacity="0.9"/>
+            </radialGradient>
+            <radialGradient id="bSun" cx="32%" cy="28%" r="70%">
+              <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.98"/>
+              <stop offset="40%" stop-color="#FFF4C2" stop-opacity="0.92"/>
+              <stop offset="80%" stop-color="#FFD047" stop-opacity="0.9"/>
+              <stop offset="100%" stop-color="#FF9D5C" stop-opacity="0.92"/>
+            </radialGradient>
+            <radialGradient id="bMint" cx="32%" cy="28%" r="70%">
+              <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.98"/>
+              <stop offset="38%" stop-color="#D4FDE8" stop-opacity="0.92"/>
+              <stop offset="78%" stop-color="#4FE09B" stop-opacity="0.88"/>
+              <stop offset="100%" stop-color="#38C4F2" stop-opacity="0.9"/>
+            </radialGradient>
+            <filter id="bubbleShadow" x="-15%" y="-15%" width="135%" height="135%">
+              <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#1E6DA8" flood-opacity="0.16"/>
+            </filter>
+          </defs>
+
+          <!-- Soft rainbow & sunlit clouds backdrop -->
+          <path d="M-30 330 A 370 300 0 0 1 710 330" fill="none" stroke="url(#rainbowArc1)" stroke-width="34"/>
+          <path d="M18 330 A 322 256 0 0 1 662 330" fill="none" stroke="#FFFFFF" stroke-width="14" opacity="0.45"/>
+
+          <g fill="#FFFFFF" opacity="0.85">
+            <path d="M24 295 C24 272 52 260 74 272 C92 250 134 256 144 282 C164 282 178 298 174 316 L18 316 Z"/>
+            <path d="M510 302 C510 280 538 268 560 280 C578 258 618 264 630 288 C652 288 666 302 662 320 L504 320 Z"/>
+          </g>
+
+          <!-- Decorative mini background bubbles -->
+          <circle cx="52" cy="72" r="14" fill="url(#bBlue)" stroke="#FFFFFF" stroke-width="2" opacity="0.85"/>
+          <circle cx="626" cy="58" r="16" fill="url(#bPink)" stroke="#FFFFFF" stroke-width="2" opacity="0.85"/>
+          <circle cx="384" cy="42" r="11" fill="url(#bSun)" stroke="#FFFFFF" stroke-width="2" opacity="0.85"/>
+          <circle cx="598" cy="242" r="12" fill="url(#bMint)" stroke="#FFFFFF" stroke-width="2" opacity="0.85"/>
+
+          <!-- Permanent cheerful sparkle burst (top-center-right) showing a just-popped bubble! -->
+          <g transform="translate(476, 72)">
+            <circle cx="0" cy="0" r="24" fill="none" stroke="#FF8EC7" stroke-width="3.5" stroke-dasharray="7 8" opacity="0.85"/>
+            <line x1="0" y1="-36" x2="0" y2="-26" stroke="#FFD147" stroke-width="5" stroke-linecap="round"/>
+            <line x1="32" y1="-16" x2="23" y2="-11" stroke="#38C4F2" stroke-width="5" stroke-linecap="round"/>
+            <line x1="30" y1="20" x2="21" y2="14" stroke="#FF7857" stroke-width="5" stroke-linecap="round"/>
+            <line x1="-30" y1="18" x2="-21" y2="13" stroke="#4FE09B" stroke-width="5" stroke-linecap="round"/>
+            <line x1="-31" y1="-17" x2="-22" y2="-12" stroke="#B18CFE" stroke-width="5" stroke-linecap="round"/>
+            <path d="M0 -13 Q2.5 -2.5 13 0 Q2.5 2.5 0 13 Q-2.5 2.5 -13 0 Q-2.5 -2.5 0 -13 Z" fill="#FFD147"/>
+          </g>
+
+          <!-- BUBBLE 1 (Left-top, large) -->
+          <g class="pop-burst" id="burst-0" transform="translate(154, 134)">
+            <circle cx="0" cy="0" r="64" fill="none" stroke="#3FB8FF" stroke-width="6" stroke-dasharray="12 12"/>
+            <path d="M0 -24 Q5 -5 24 0 Q5 5 0 24 Q-5 5 -24 0 Q-5 -5 0 -24 Z" fill="#FFD147"/>
+          </g>
+          <g class="interactive-bubble float-a" data-bubble="0" filter="url(#bubbleShadow)" tabindex="0" role="button" aria-label="Pop bubble 1">
+            <circle cx="154" cy="134" r="68" fill="url(#bBlue)" stroke="#FFFFFF" stroke-width="4.5"/>
+            <path d="M110 106 A 50 50 0 0 1 152 80" fill="none" stroke="#FFFFFF" stroke-width="9.5" stroke-linecap="round" opacity="0.95"/>
+            <circle cx="168" cy="82" r="5" fill="#FFFFFF"/>
+            <path d="M192 172 A 52 52 0 0 1 146 188" fill="none" stroke="#FFE6F4" stroke-width="5" stroke-linecap="round" opacity="0.7"/>
+            <g id="bubble-content-0"><text x="154" y="157" text-anchor="middle" font-family="'Fredoka', 'Baloo 2', sans-serif" font-size="68" font-weight="700" fill="#1D3557" stroke="#FFFFFF" stroke-width="8" paint-order="stroke" stroke-linejoin="round">A</text></g>
+          </g>
+
+          <!-- BUBBLE 2 (Center-bottom, large) -->
+          <g class="pop-burst" id="burst-1" transform="translate(336, 222)">
+            <circle cx="0" cy="0" r="66" fill="none" stroke="#FF8EC7" stroke-width="6" stroke-dasharray="12 12"/>
+            <path d="M0 -24 Q5 -5 24 0 Q5 5 0 24 Q-5 5 -24 0 Q-5 -5 0 -24 Z" fill="#FFD147"/>
+          </g>
+          <g class="interactive-bubble float-b" data-bubble="1" filter="url(#bubbleShadow)" tabindex="0" role="button" aria-label="Pop bubble 2">
+            <circle cx="336" cy="222" r="70" fill="url(#bPink)" stroke="#FFFFFF" stroke-width="4.5"/>
+            <path d="M291 193 A 51 51 0 0 1 334 167" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" opacity="0.95"/>
+            <circle cx="351" cy="170" r="5.5" fill="#FFFFFF"/>
+            <path d="M375 260 A 53 53 0 0 1 328 276" fill="none" stroke="#FFF4C2" stroke-width="5" stroke-linecap="round" opacity="0.7"/>
+            <g id="bubble-content-1"><text x="336" y="246" text-anchor="middle" font-family="'Fredoka', 'Baloo 2', sans-serif" font-size="70" font-weight="700" fill="#1D3557" stroke="#FFFFFF" stroke-width="8" paint-order="stroke" stroke-linejoin="round">B</text></g>
+          </g>
+
+          <!-- BUBBLE 3 (Right-mid, large) -->
+          <g class="pop-burst" id="burst-2" transform="translate(534, 178)">
+            <circle cx="0" cy="0" r="62" fill="none" stroke="#4FE09B" stroke-width="6" stroke-dasharray="12 12"/>
+            <path d="M0 -24 Q5 -5 24 0 Q5 5 0 24 Q-5 5 -24 0 Q-5 -5 0 -24 Z" fill="#FFD147"/>
+          </g>
+          <g class="interactive-bubble float-c" data-bubble="2" filter="url(#bubbleShadow)" tabindex="0" role="button" aria-label="Pop bubble 3">
+            <circle cx="534" cy="178" r="66" fill="url(#bMint)" stroke="#FFFFFF" stroke-width="4.5"/>
+            <path d="M492 150 A 48 48 0 0 1 532 126" fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" opacity="0.95"/>
+            <circle cx="548" cy="128" r="5" fill="#FFFFFF"/>
+            <path d="M570 214 A 50 50 0 0 1 526 230" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity="0.65"/>
+            <g id="bubble-content-2"><text x="534" y="200" text-anchor="middle" font-family="'Fredoka', 'Baloo 2', sans-serif" font-size="66" font-weight="700" fill="#1D3557" stroke="#FFFFFF" stroke-width="8" paint-order="stroke" stroke-linejoin="round">C</text></g>
+          </g>
+
+          <!-- BUBBLE 4 (Sunny Star Bubble, upper-center-left) -->
+          <g class="pop-burst" id="burst-3" transform="translate(308, 76)">
+            <circle cx="0" cy="0" r="46" fill="none" stroke="#FFD147" stroke-width="5" stroke-dasharray="9 9"/>
+            <path d="M0 -18 Q4 -4 18 0 Q4 4 0 18 Q-4 4 -18 0 Q-4 -4 0 -18 Z" fill="#FF7857"/>
+          </g>
+          <g class="interactive-bubble float-d" data-bubble="3" filter="url(#bubbleShadow)" tabindex="0" role="button" aria-label="Pop bonus star bubble">
+            <circle cx="308" cy="76" r="42" fill="url(#bSun)" stroke="#FFFFFF" stroke-width="4"/>
+            <path d="M281 59 A 31 31 0 0 1 306 43" fill="none" stroke="#FFFFFF" stroke-width="6.5" stroke-linecap="round" opacity="0.95"/>
+            <circle cx="317" cy="45" r="3.5" fill="#FFFFFF"/>
+            <g id="bubble-content-3"><g transform="translate(308,76) scale(0.68)"><path d="M0 -30 L8.8 -10 L30 -7.5 L14.5 7 L18.5 28.5 L0 18 L-18.5 28.5 L-14.5 7 L-30 -7.5 L-8.8 -10 Z" fill="#FF9E1B" stroke="#B86000" stroke-width="3.5" stroke-linejoin="round"/></g></g>
+          </g>
+
+          <!-- Cute little smiling bubble mascot peeking at bottom-left -->
+          <g transform="translate(86, 266)" filter="url(#bubbleShadow)">
+            <circle cx="0" cy="0" r="34" fill="url(#bBlue)" stroke="#FFFFFF" stroke-width="3.5"/>
+            <path d="M-20 -14 A 24 24 0 0 1 0 -24" fill="none" stroke="#FFFFFF" stroke-width="5.5" stroke-linecap="round"/>
+            <circle cx="-10" cy="-2" r="3.8" fill="#1D3557"/>
+            <circle cx="-11" cy="-3.3" r="1.4" fill="#FFFFFF"/>
+            <circle cx="10" cy="-2" r="3.8" fill="#1D3557"/>
+            <circle cx="9" cy="-3.3" r="1.4" fill="#FFFFFF"/>
+            <ellipse cx="-16" cy="5" rx="5" ry="3" fill="#FF8FA3" opacity="0.7"/>
+            <ellipse cx="16" cy="5" rx="5" ry="3" fill="#FF8FA3" opacity="0.7"/>
+            <path d="M-7 6 Q0 14 7 6" fill="none" stroke="#1D3557" stroke-width="3.2" stroke-linecap="round"/>
+          </g>
+        </svg>
+
+        <div class="play-toast" id="playToast" role="status" aria-live="polite"></div>
+      </div>
+
+      <div class="hero-content">
+        <div class="hero-badge" id="heroBadge">
+          <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.4l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.2l-5.8 3.1 1.1-6.5L2.6 9.2l6.5-.9z" fill="#FFAA00" stroke="#B86B00" stroke-width="1.4" stroke-linejoin="round"/></svg>
+          <span id="heroBadgeText">First Words • Ages 5–6</span>
+        </div>
+
+        <h1 class="hero-title">Bubble Pop</h1>
+        <p class="hero-subtitle" id="heroSubtitle">Pop the floating word bubbles to read and hear the words!</p>
+
+        <div class="hero-actions">
+          <a class="play-btn" id="playButton" href="game.html">
+            <svg id="playButtonIcon" viewBox="0 0 36 36" aria-hidden="true">
+              <path d="M10 7.6 C10 5.4 12.4 4.1 14.3 5.2 L29.4 15.1 C31.1 16.2 31.1 18.8 29.4 19.9 L14.3 29.8 C12.4 30.9 10 29.6 10 27.4 Z" fill="#FFFFFF"/>
+            </svg>
+            <span id="playButtonLabel">PLAY</span>
+          </a>
+
+          <button class="customize-btn" id="customizeButton" type="button">
+            <img src="assets/img/ui/icon-settings.svg" alt="" aria-hidden="true">
+            <span>Customize</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="upcoming-grid" aria-label="Upcoming games">
+      <button class="soon-card theme-peach" type="button" data-game="Feed the Critter" aria-label="Feed the Critter — Coming soon">
+        <div class="soon-art">
+          <img src="assets/img/hub/soon-critter.svg" alt="Cute smiling woodland critter with floating apple and star snacks">
+          <span class="soon-badge">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.4 7.2L22 12l-7.6 2.8L12 22l-2.4-7.2L2 12l7.6-2.8L12 2z"/></svg>
+            Soon
+          </span>
+        </div>
+        <div class="soon-meta">
+          <span class="soon-title">Feed the Critter</span>
+          <span class="soon-dot" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24"><path d="M12 2l2.4 7.2L22 12l-7.6 2.8L12 22l-2.4-7.2L2 12l7.6-2.8L12 2z" fill="#FF8F3F"/></svg>
+          </span>
+        </div>
+      </button>
+
+      <button class="soon-card theme-mint" type="button" data-game="Lily Pad Hop" aria-label="Lily Pad Hop — Coming soon">
+        <div class="soon-art">
+          <img src="assets/img/hub/soon-frog.svg" alt="Cheerful green frog sitting on numbered sunny pond lily pads">
+          <span class="soon-badge">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.4 7.2L22 12l-7.6 2.8L12 22l-2.4-7.2L2 12l7.6-2.8L12 2z"/></svg>
+            Soon
+          </span>
+        </div>
+        <div class="soon-meta">
+          <span class="soon-title">Lily Pad Hop</span>
+          <span class="soon-dot" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24"><path d="M12 2l2.4 7.2L22 12l-7.6 2.8L12 22l-2.4-7.2L2 12l7.6-2.8L12 2z" fill="#22B568"/></svg>
+          </span>
+        </div>
+      </button>
+
+      <button class="soon-card theme-lavender" type="button" data-game="Firefly Jar" aria-label="Firefly Jar — Coming soon">
+        <div class="soon-art">
+          <img src="assets/img/hub/soon-firefly.svg" alt="Warm twilight mason jar with glowing smiling fireflies">
+          <span class="soon-badge">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.4 7.2L22 12l-7.6 2.8L12 22l-2.4-7.2L2 12l7.6-2.8L12 2z"/></svg>
+            Soon
+          </span>
+        </div>
+        <div class="soon-meta">
+          <span class="soon-title">Firefly Jar</span>
+          <span class="soon-dot" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24"><path d="M12 2l2.4 7.2L22 12l-7.6 2.8L12 22l-2.4-7.2L2 12l7.6-2.8L12 2z" fill="#636DF0"/></svg>
+          </span>
+        </div>
+      </button>
+    </section>
+  </main>
+
+  <script type="module" src="js/hub.js"></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <title>Cozy Castle Playroom Background</title>
+  <defs>
+    <linearGradient id="bgCastleWall" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#EFE4FF"/>
+      <stop offset="72%" stop-color="#FAF5FF"/>
+      <stop offset="100%" stop-color="#F5E6D3"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bgCastleWall)"/>
+  <path d="M120 260a90 90 0 0 1 180 0v120H120z" fill="#D5EAFF" stroke="#C8B6FF" stroke-width="12"/>
+  <path d="M1300 260a90 90 0 0 1 180 0v120h-180z" fill="#D5EAFF" stroke="#C8B6FF" stroke-width="12"/>
+  <rect y="770" width="1600" height="130" fill="#EBD2B4"/>
+  <ellipse cx="800" cy="845" rx="480" ry="42" fill="#D8C2FF" opacity="0.6"/>
+</svg>

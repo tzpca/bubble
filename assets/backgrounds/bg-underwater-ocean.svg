@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <title>Underwater Ocean Background</title>
+  <defs>
+    <linearGradient id="bgOceanWater" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#B8EEFF"/>
+      <stop offset="65%" stop-color="#7FD9FA"/>
+      <stop offset="100%" stop-color="#4DBCEB"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bgOceanWater)"/>
+  <g fill="#FFFFFF" opacity="0.16">
+    <polygon points="240,0 440,0 560,900 180,900"/>
+    <polygon points="1060,0 1240,0 1360,900 980,900"/>
+  </g>
+  <path d="M0 800 Q 400 760 800 805 T 1600 790 L 1600 900 L 0 900 Z" fill="#F8E2B0"/>
+  <path d="M90 860 Q 65 780 95 700 Q 125 640 100 580" fill="none" stroke="#24C486" stroke-width="18" stroke-linecap="round"/>
+  <path d="M1500 860 Q 1475 780 1505 700 Q 1530 640 1505 580" fill="none" stroke="#24C486" stroke-width="18" stroke-linecap="round"/>
+</svg>

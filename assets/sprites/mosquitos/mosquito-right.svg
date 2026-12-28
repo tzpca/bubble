@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <title>Cute Mosquito Flying Right</title>
+  <defs>
+    <linearGradient id="mosqRightBody" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#9B8BFF"/>
+      <stop offset="100%" stop-color="#6B5CE7"/>
+    </linearGradient>
+    <linearGradient id="mosqRightWing" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#CBEFFF" stop-opacity="0.8"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(256 0) scale(-1 1)">
+    <g id="wings">
+      <ellipse cx="102" cy="64" rx="46" ry="26" transform="rotate(-24 102 64)" fill="url(#mosqRightWing)" stroke="#68C8F8" stroke-width="4"/>
+      <ellipse cx="164" cy="66" rx="42" ry="24" transform="rotate(22 164 66)" fill="url(#mosqRightWing)" stroke="#68C8F8" stroke-width="4"/>
+    </g>
+    <g id="legs" stroke="#1D3557" stroke-width="4.5" stroke-linecap="round" fill="none">
+      <path d="M84 196l-18 28"/>
+      <path d="M128 206v24"/>
+      <path d="M172 196l18 28"/>
+      <path d="M52 104L24 114" stroke="#FF7857" stroke-width="5"/>
+    </g>
+    <g id="body">
+      <ellipse cx="128" cy="144" rx="84" ry="74" fill="url(#mosqRightBody)" stroke="#1D3557" stroke-width="5"/>
+      <ellipse cx="128" cy="154" rx="72" ry="44" fill="#FFFDF8" stroke="#E0D8FF" stroke-width="3"/>
+    </g>
+    <g id="face">
+      <circle cx="96" cy="96" r="18" fill="#FFFFFF" stroke="#1D3557" stroke-width="4"/>
+      <circle cx="144" cy="96" r="18" fill="#FFFFFF" stroke="#1D3557" stroke-width="4"/>
+      <circle cx="91" cy="96" r="7" fill="#1D3557"/>
+      <circle cx="139" cy="96" r="7" fill="#1D3557"/>
+      <circle cx="88" cy="92" r="3" fill="#FFFFFF"/>
+      <circle cx="136" cy="92" r="3" fill="#FFFFFF"/>
+      <circle cx="72" cy="108" r="6" fill="#FF9CD4" opacity="0.7"/>
+      <circle cx="168" cy="108" r="6" fill="#FF9CD4" opacity="0.7"/>
+    </g>
+  </g>
+  <rect id="word-safe-zone" x="56.32" y="110.08" width="143.36" height="87.04" rx="18" fill="none" opacity="0"/>
+</svg>

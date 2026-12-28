@@ -1,0 +1,69 @@
+{
+  "id": "nature",
+  "label": "Nature",
+  "ageBand": "5-6",
+  "kind": "word",
+  "displayCase": "upper",
+  "items": [
+    {
+      "id": "sun",
+      "text": "SUN",
+      "speak": "sun"
+    },
+    {
+      "id": "moon",
+      "text": "MOON",
+      "speak": "moon"
+    },
+    {
+      "id": "star",
+      "text": "STAR",
+      "speak": "star"
+    },
+    {
+      "id": "tree",
+      "text": "TREE",
+      "speak": "tree"
+    },
+    {
+      "id": "rain",
+      "text": "RAIN",
+      "speak": "rain"
+    },
+    {
+      "id": "leaf",
+      "text": "LEAF",
+      "speak": "leaf"
+    },
+    {
+      "id": "rock",
+      "text": "ROCK",
+      "speak": "rock"
+    },
+    {
+      "id": "hill",
+      "text": "HILL",
+      "speak": "hill"
+    },
+    {
+      "id": "lake",
+      "text": "LAKE",
+      "speak": "lake"
+    },
+    {
+      "id": "snow",
+      "text": "SNOW",
+      "speak": "snow"
+    },
+    {
+      "id": "cloud",
+      "text": "CLOUD",
+      "speak": "cloud"
+    },
+    {
+      "id": "flower",
+      "text": "FLOWER",
+      "speak": "flower"
+    }
+  ]
+}

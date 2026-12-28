@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <title>Twilight Pond Background</title>
+  <defs>
+    <linearGradient id="bgPondSky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#283566"/>
+      <stop offset="55%" stop-color="#43578E"/>
+      <stop offset="100%" stop-color="#2C496E"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bgPondSky)"/>
+  <circle cx="1380" cy="150" r="56" fill="#FFF3B0" opacity="0.92"/>
+  <circle cx="1402" cy="140" r="48" fill="#2F3F73"/>
+  <rect y="740" width="1600" height="160" fill="#244B6E"/>
+  <ellipse cx="220" cy="820" rx="110" ry="26" fill="#3FA67E"/>
+  <ellipse cx="1360" cy="830" rx="120" ry="28" fill="#3FA67E"/>
+  <g fill="#FFE680" opacity="0.75">
+    <circle cx="140" cy="640" r="6"/>
+    <circle cx="1460" cy="620" r="7"/>
+    <circle cx="180" cy="240" r="4"/>
+    <circle cx="1220" cy="210" r="4"/>
+  </g>
+</svg>

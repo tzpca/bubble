@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <title>Blue Bubble</title>
+  <defs>
+    <radialGradient id="bubbleBlueFill" cx="38%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.96"/>
+      <stop offset="52%" stop-color="#E4F7FF" stop-opacity="0.82"/>
+      <stop offset="86%" stop-color="#9CE2FF" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#4BC4FF" stop-opacity="0.96"/>
+    </radialGradient>
+  </defs>
+  <g id="body">
+    <circle cx="128" cy="128" r="110" fill="url(#bubbleBlueFill)" stroke="#FFFFFF" stroke-width="7"/>
+    <circle cx="128" cy="128" r="110" fill="none" stroke="#4BC4FF" stroke-width="4" opacity="0.65"/>
+    <circle cx="128" cy="136" r="78" fill="#FFFFFF" opacity="0.52"/>
+  </g>
+  <g id="highlight">
+    <ellipse cx="82" cy="68" rx="34" ry="18" transform="rotate(-28 82 68)" fill="#FFFFFF" opacity="0.85"/>
+    <circle cx="58" cy="96" r="9" fill="#FFFFFF" opacity="0.78"/>
+    <path d="M174 188a76 76 0 0 0 28-36" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" opacity="0.55"/>
+  </g>
+  <rect id="word-safe-zone" x="48.64" y="84.48" width="158.72" height="102.4" rx="18" fill="none" opacity="0"/>
+</svg>

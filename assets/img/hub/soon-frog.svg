@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 200" role="img" aria-label="Cheerful green frog sitting on numbered sunny pond lily pads">
+            <defs>
+              <linearGradient id="pondBg" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#B9F2FF"/>
+                <stop offset="100%" stop-color="#6DD9F5"/>
+              </linearGradient>
+            </defs>
+            <rect width="360" height="200" fill="url(#pondBg)"/>
+            <!-- Pond water ripples -->
+            <ellipse cx="82" cy="146" rx="58" ry="18" fill="none" stroke="#FFFFFF" stroke-width="3" opacity="0.45"/>
+            <ellipse cx="186" cy="134" rx="70" ry="22" fill="none" stroke="#FFFFFF" stroke-width="3" opacity="0.5"/>
+            <ellipse cx="290" cy="156" rx="52" ry="16" fill="none" stroke="#FFFFFF" stroke-width="3" opacity="0.45"/>
+            <path d="M40 52 Q65 44 90 52" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" opacity="0.55"/>
+            <path d="M242 42 Q272 34 302 42" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" opacity="0.55"/>
+
+            <!-- Lily Pad 1 (left) -->
+            <g transform="translate(76, 144)">
+              <path d="M0 0 L48 -8 A 50 22 0 1 1 36 -17 Z" fill="#46C96E" stroke="#289E4F" stroke-width="3"/>
+              <text x="-8" y="8" text-anchor="middle" font-family="'Fredoka', sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">1</text>
+            </g>
+
+            <!-- Lily Pad 3 (right) with pink lotus flower -->
+            <g transform="translate(288, 152)">
+              <path d="M0 0 L-44 -10 A 46 20 0 1 0 -30 -17 Z" fill="#46C96E" stroke="#289E4F" stroke-width="3"/>
+              <text x="-4" y="7" text-anchor="middle" font-family="'Fredoka', sans-serif" font-size="23" font-weight="700" fill="#FFFFFF">3</text>
+              <!-- Pink lotus blossom -->
+              <g transform="translate(24, -18)">
+                <ellipse cx="-10" cy="0" rx="8" ry="13" transform="rotate(-30 -10 0)" fill="#FF92C2"/>
+                <ellipse cx="10" cy="0" rx="8" ry="13" transform="rotate(30 10 0)" fill="#FF92C2"/>
+                <ellipse cx="0" cy="-3" rx="8" ry="14" fill="#FFB3D6"/>
+                <circle cx="0" cy="2" r="4.5" fill="#FFD147"/>
+              </g>
+            </g>
+
+            <!-- Hopping dotted arc -->
+            <path d="M98 102 Q136 52 162 84" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-dasharray="6 8" stroke-linecap="round" opacity="0.85"/>
+
+            <!-- Lily Pad 2 (center hero pad) -->
+            <g transform="translate(184, 134)">
+              <path d="M0 0 L60 -10 A 62 27 0 1 1 46 -21 Z" fill="#52D97B" stroke="#289E4F" stroke-width="3.5"/>
+              <text x="-38" y="10" text-anchor="middle" font-family="'Fredoka', sans-serif" font-size="22" font-weight="700" fill="#FFFFFF" opacity="0.9">2</text>
+            </g>
+
+            <!-- Cheerful cute green frog sitting on Pad 2 -->
+            <g transform="translate(188, 102)">
+              <!-- Back legs -->
+              <ellipse cx="-32" cy="20" rx="18" ry="12" fill="#32B85D"/>
+              <ellipse cx="32" cy="20" rx="18" ry="12" fill="#32B85D"/>
+              <!-- Round frog body -->
+              <ellipse cx="0" cy="8" rx="40" ry="30" fill="#46D673"/>
+              <!-- Warm cream belly -->
+              <ellipse cx="0" cy="18" rx="26" ry="16" fill="#E9FFD8"/>
+              <!-- Big popping frog eyes -->
+              <circle cx="-20" cy="-22" r="15" fill="#46D673"/>
+              <circle cx="20" cy="-22" r="15" fill="#46D673"/>
+              <circle cx="-20" cy="-22" r="10.5" fill="#FFFFFF"/>
+              <circle cx="20" cy="-22" r="10.5" fill="#FFFFFF"/>
+              <circle cx="-18" cy="-22" r="6" fill="#1D3557"/>
+              <circle cx="22" cy="-22" r="6" fill="#1D3557"/>
+              <circle cx="-20" cy="-24.5" r="2.3" fill="#FFFFFF"/>
+              <circle cx="20" cy="-24.5" r="2.3" fill="#FFFFFF"/>
+              <!-- Rosy cheeks & big smile -->
+              <ellipse cx="-26" cy="2" rx="7" ry="4.5" fill="#FF8FA3" opacity="0.72"/>
+              <ellipse cx="26" cy="2" rx="7" ry="4.5" fill="#FF8FA3" opacity="0.72"/>
+              <path d="M-16 2 Q0 16 16 2" fill="none" stroke="#1D3557" stroke-width="4" stroke-linecap="round"/>
+            </g>
+          </svg>

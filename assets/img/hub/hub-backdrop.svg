@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice">
+      <defs>
+        <linearGradient id="hillBack" x1="0%" y1="0%" x2="0%" y2="100%">
+          <stop offset="0%" stop-color="#D7F3D0" stop-opacity="0.72"/>
+          <stop offset="100%" stop-color="#C5EBBF" stop-opacity="0.55"/>
+        </linearGradient>
+        <linearGradient id="hillFront" x1="0%" y1="0%" x2="0%" y2="100%">
+          <stop offset="0%" stop-color="#E7F8D6" stop-opacity="0.8"/>
+          <stop offset="100%" stop-color="#D5F2C3" stop-opacity="0.65"/>
+        </linearGradient>
+      </defs>
+      <!-- Soft puffy clouds -->
+      <g fill="#FFFFFF" opacity="0.78">
+        <path d="M120 130 C120 105 148 92 170 106 C185 84 226 88 236 112 C258 110 274 128 268 148 L112 148 C104 142 108 130 120 130 Z"/>
+        <path d="M1110 102 C1110 78 1140 66 1164 80 C1180 56 1226 60 1238 86 C1262 84 1280 104 1272 124 L1102 124 C1094 116 1098 102 1110 102 Z"/>
+        <path d="M620 74 C620 58 640 50 656 59 C668 44 698 48 706 64 C722 63 734 76 728 90 L614 90 C608 84 612 74 620 74 Z" opacity="0.65"/>
+      </g>
+      <!-- Soft rolling meadow hills at bottom edge -->
+      <path d="M-40 820 Q340 730 760 805 T1500 780 L1500 920 L-40 920 Z" fill="url(#hillBack)"/>
+      <path d="M-40 855 Q420 795 880 845 T1500 830 L1500 920 L-40 920 Z" fill="url(#hillFront)"/>
+    </svg>

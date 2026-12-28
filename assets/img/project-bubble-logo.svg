@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 280" width="800" height="280" role="img" aria-label="Project Bubble Logo">
+  <defs>
+    <!-- Hero soap bubble iridescent radial gradient -->
+    <radialGradient id="heroBubbleFill" cx="35%" cy="30%" r="68%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="32%" stop-color="#D7F4FF" stop-opacity="0.82"/>
+      <stop offset="68%" stop-color="#87D9FF" stop-opacity="0.72"/>
+      <stop offset="88%" stop-color="#C8B6FF" stop-opacity="0.78"/>
+      <stop offset="100%" stop-color="#FFACE0" stop-opacity="0.88"/>
+    </radialGradient>
+
+    <linearGradient id="heroBubbleRim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7EE8FA"/>
+      <stop offset="45%" stop-color="#3FB8FF"/>
+      <stop offset="78%" stop-color="#B18CFE"/>
+      <stop offset="100%" stop-color="#FF8FC7"/>
+    </linearGradient>
+
+    <radialGradient id="pinkBubbleFill" cx="34%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="40%" stop-color="#FFE0F2" stop-opacity="0.85"/>
+      <stop offset="80%" stop-color="#FF9CD4" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#B892FF" stop-opacity="0.88"/>
+    </radialGradient>
+
+    <radialGradient id="sunnyBubbleFill" cx="34%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.96"/>
+      <stop offset="42%" stop-color="#FFF2B8" stop-opacity="0.86"/>
+      <stop offset="82%" stop-color="#FFD059" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#FF9E6D" stop-opacity="0.88"/>
+    </radialGradient>
+
+    <radialGradient id="mintBubbleFill" cx="34%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="40%" stop-color="#D3FCE6" stop-opacity="0.85"/>
+      <stop offset="82%" stop-color="#5FE3A1" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#38C4F2" stop-opacity="0.88"/>
+    </radialGradient>
+
+    <!-- Wordmark vibrant sky-blue gradient -->
+    <linearGradient id="wordmarkGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#53D2FF"/>
+      <stop offset="48%" stop-color="#22A7F2"/>
+      <stop offset="100%" stop-color="#147FD1"/>
+    </linearGradient>
+
+    <!-- Soft drop shadow for emblem -->
+    <filter id="softShadow" x="-15%" y="-15%" width="135%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#17619A" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+
+  <!-- Subtle background sparkle dots -->
+  <g opacity="0.95">
+    <!-- 4-point golden star top-left -->
+    <path d="M50 86 Q53 100 67 103 Q53 106 50 120 Q47 106 33 103 Q47 100 50 86 Z" fill="#FFD147"/>
+    <!-- 4-point coral star top-right -->
+    <path d="M742 54 Q744.5 64 754.5 66.5 Q744.5 69 742 79 Q739.5 69 729.5 66.5 Q739.5 64 742 54 Z" fill="#FF85A1"/>
+    <!-- 4-point golden star bottom-right -->
+    <path d="M730 198 Q733 210 745 213 Q733 216 730 228 Q727 216 715 213 Q727 210 730 198 Z" fill="#FFD147"/>
+    <!-- Small dots -->
+    <circle cx="242" cy="190" r="5" fill="#FFD147"/>
+    <circle cx="486" cy="54" r="5" fill="#6BE0A8"/>
+    <circle cx="640" cy="48" r="4" fill="#FF8FC7"/>
+  </g>
+
+  <!-- LEFT BUBBLE CLUSTER EMBLEM -->
+  <g filter="url(#softShadow)">
+    <!-- Back small sunny bubble (top-left) -->
+    <g>
+      <circle cx="78" cy="64" r="18" fill="url(#sunnyBubbleFill)" stroke="#FFB838" stroke-width="2.5"/>
+      <path d="M68 58 A 12 12 0 0 1 78 51" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+    </g>
+
+    <!-- Back bottom-left mint bubble -->
+    <g>
+      <circle cx="64" cy="204" r="23" fill="url(#mintBubbleFill)" stroke="#38C48B" stroke-width="2.5"/>
+      <path d="M51 196 A 16 16 0 0 1 64 187" fill="none" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round"/>
+      <circle cx="73" cy="189" r="2.6" fill="#FFFFFF"/>
+    </g>
+
+    <!-- Hero big iridescent bubble -->
+    <g>
+      <circle cx="144" cy="146" r="76" fill="url(#heroBubbleFill)" stroke="url(#heroBubbleRim)" stroke-width="5"/>
+      <!-- Inner rainbow rim glow -->
+      <circle cx="144" cy="146" r="69" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-opacity="0.65"/>
+      <!-- Crisp glossy top-left specular crescent -->
+      <path d="M94 114 A 57 57 0 0 1 141 85" fill="none" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round" opacity="0.95"/>
+      <circle cx="159" cy="87" r="6" fill="#FFFFFF" opacity="0.95"/>
+      <!-- Subtle warm lower-right reflection -->
+      <path d="M188 188 A 58 58 0 0 1 136 206" fill="none" stroke="#FFE6F4" stroke-width="6" stroke-linecap="round" opacity="0.75"/>
+
+      <!-- Cheerful friendly bubble face -->
+      <circle cx="122" cy="142" r="7.5" fill="#1D3557"/>
+      <circle cx="119.5" cy="139.5" r="2.8" fill="#FFFFFF"/>
+      <circle cx="166" cy="142" r="7.5" fill="#1D3557"/>
+      <circle cx="163.5" cy="139.5" r="2.8" fill="#FFFFFF"/>
+      <!-- Rosy cheeks -->
+      <ellipse cx="107" cy="155" rx="10" ry="6" fill="#FF8FA3" opacity="0.65"/>
+      <ellipse cx="181" cy="155" rx="10" ry="6" fill="#FF8FA3" opacity="0.65"/>
+      <!-- Big joyful smile -->
+      <path d="M128 158 Q144 176 160 158" fill="none" stroke="#1D3557" stroke-width="6" stroke-linecap="round"/>
+    </g>
+
+    <!-- Front-right pink companion bubble -->
+    <g>
+      <circle cx="216" cy="82" r="29" fill="url(#pinkBubbleFill)" stroke="#F47CC2" stroke-width="3"/>
+      <path d="M199 72 A 20 20 0 0 1 217 61" fill="none" stroke="#FFFFFF" stroke-width="5.5" stroke-linecap="round"/>
+      <circle cx="226" cy="64" r="3" fill="#FFFFFF"/>
+    </g>
+
+    <!-- Tiny accent bubble -->
+    <g>
+      <circle cx="236" cy="132" r="12" fill="url(#sunnyBubbleFill)" stroke="#FFA834" stroke-width="2"/>
+      <circle cx="232" cy="128" r="3" fill="#FFFFFF"/>
+    </g>
+  </g>
+
+  <!-- RIGHT WORDMARK -->
+  <g>
+    <!-- "PROJECT" sunny coral pill badge -->
+    <rect x="272" y="44" width="168" height="44" rx="22" fill="#DF5638"/>
+    <rect x="272" y="38" width="168" height="44" rx="22" fill="#FF7857"/>
+    <rect x="278" y="42" width="156" height="14" rx="7" fill="#FFFFFF" opacity="0.22"/>
+    <text x="356" y="68" text-anchor="middle" font-family="'Fredoka', 'Baloo 2', 'Varela Round', sans-serif" font-size="23" font-weight="700" letter-spacing="4" fill="#FFFFFF">PROJECT</text>
+
+    <!-- "Bubble" 3D chunky sticker wordmark -->
+    <!-- Layer 1: Extruded 3D deep blue shadow -->
+    <text x="268" y="210" font-family="'Fredoka', 'Baloo 2', 'Varela Round', sans-serif" font-size="136" font-weight="700" letter-spacing="-1" fill="#1368A6" stroke="#1368A6" stroke-width="15" stroke-linejoin="round">Bubble</text>
+    <!-- Layer 2: Crisp white sticker rim -->
+    <text x="268" y="200" font-family="'Fredoka', 'Baloo 2', 'Varela Round', sans-serif" font-size="136" font-weight="700" letter-spacing="-1" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="13" stroke-linejoin="round">Bubble</text>
+    <!-- Layer 3: Vibrant glossy sky-blue fill -->
+    <text x="268" y="200" font-family="'Fredoka', 'Baloo 2', 'Varela Round', sans-serif" font-size="136" font-weight="700" letter-spacing="-1" fill="url(#wordmarkGrad)">Bubble</text>
+  </g>
+
+  <!-- Floating bubbles trailing off the wordmark on the right -->
+  <g filter="url(#softShadow)">
+    <circle cx="702" cy="84" r="24" fill="url(#heroBubbleFill)" stroke="url(#heroBubbleRim)" stroke-width="2.5"/>
+    <path d="M688 76 A 16 16 0 0 1 703 67" fill="none" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round"/>
+
+    <circle cx="748" cy="124" r="14" fill="url(#mintBubbleFill)" stroke="#38C48B" stroke-width="2"/>
+    <circle cx="743" cy="119" r="3.5" fill="#FFFFFF"/>
+
+    <circle cx="662" cy="60" r="11" fill="url(#sunnyBubbleFill)" stroke="#FFA834" stroke-width="2"/>
+    <circle cx="658" cy="56" r="2.8" fill="#FFFFFF"/>
+  </g>
+</svg>

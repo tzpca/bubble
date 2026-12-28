@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <title>Starry Space Background</title>
+  <defs>
+    <linearGradient id="bgSpaceSky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#141A3B"/>
+      <stop offset="60%" stop-color="#222C63"/>
+      <stop offset="100%" stop-color="#19214D"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bgSpaceSky)"/>
+  <circle cx="1410" cy="170" r="68" fill="#FF9CD4" opacity="0.85"/>
+  <ellipse cx="1410" cy="174" rx="112" ry="22" transform="rotate(-16 1410 174)" fill="none" stroke="#FFE066" stroke-width="10" opacity="0.8"/>
+  <g fill="#FFF9D6" opacity="0.8">
+    <circle cx="120" cy="140" r="5"/>
+    <circle cx="280" cy="220" r="4"/>
+    <circle cx="180" cy="760" r="5"/>
+    <circle cx="1460" cy="720" r="5"/>
+    <circle cx="1240" cy="120" r="4"/>
+    <circle cx="420" cy="95" r="3"/>
+    <circle cx="1100" cy="810" r="4"/>
+  </g>
+</svg>

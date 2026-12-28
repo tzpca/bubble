@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <title>Sunlit Meadow Background</title>
+  <defs>
+    <linearGradient id="bgMeadowSky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#CBEFFF"/>
+      <stop offset="60%" stop-color="#F1FAFF"/>
+      <stop offset="100%" stop-color="#FFF9E6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bgMeadowSky)"/>
+  <g opacity="0.22" fill="none" stroke-width="26">
+    <path d="M180 780 A 620 620 0 0 1 1420 780" stroke="#FF9CD4"/>
+    <path d="M210 780 A 590 590 0 0 1 1390 780" stroke="#FFD147"/>
+    <path d="M240 780 A 560 560 0 0 1 1360 780" stroke="#5FE3A1"/>
+    <path d="M270 780 A 530 530 0 0 1 1330 780" stroke="#4BC4FF"/>
+  </g>
+  <g fill="#FFFFFF" opacity="0.88">
+    <ellipse cx="220" cy="140" rx="110" ry="38"/>
+    <circle cx="190" cy="120" r="42"/>
+    <circle cx="248" cy="116" r="46"/>
+    <ellipse cx="1360" cy="130" rx="120" ry="40"/>
+    <circle cx="1330" cy="112" r="44"/>
+    <circle cx="1395" cy="108" r="48"/>
+  </g>
+  <path d="M0 780 Q 400 710 820 770 T 1600 740 L 1600 900 L 0 900 Z" fill="#D4F5CE"/>
+  <path d="M0 830 Q 440 780 920 830 T 1600 810 L 1600 900 L 0 900 Z" fill="#B5EBB2"/>
+</svg>

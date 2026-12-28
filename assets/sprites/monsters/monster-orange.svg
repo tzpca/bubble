@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <title>Friendly Orange Monster</title>
+  <defs>
+    <linearGradient id="monOrangeFill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFC078"/>
+      <stop offset="100%" stop-color="#FF8757"/>
+    </linearGradient>
+  </defs>
+  <g id="horns">
+    <path d="M76 66C66 36 86 24 100 50z" fill="#4BC4FF" stroke="#1D3557" stroke-width="4.5" stroke-linejoin="round"/>
+    <path d="M180 66C190 36 170 24 156 50z" fill="#4BC4FF" stroke="#1D3557" stroke-width="4.5" stroke-linejoin="round"/>
+  </g>
+  <g id="arms">
+    <ellipse cx="44" cy="148" rx="18" ry="13" transform="rotate(-20 44 148)" fill="#FF8757" stroke="#1D3557" stroke-width="4.5"/>
+    <ellipse cx="212" cy="148" rx="18" ry="13" transform="rotate(20 212 148)" fill="#FF8757" stroke="#1D3557" stroke-width="4.5"/>
+  </g>
+  <g id="body">
+    <rect x="46" y="48" width="164" height="178" rx="76" fill="url(#monOrangeFill)" stroke="#1D3557" stroke-width="5"/>
+    <rect x="54" y="128" width="148" height="82" rx="34" fill="#FFFDF8" stroke="#E8E4F8" stroke-width="3"/>
+  </g>
+  <g id="face">
+    <circle cx="98" cy="92" r="16" fill="#FFFFFF" stroke="#1D3557" stroke-width="4"/>
+    <circle cx="158" cy="92" r="16" fill="#FFFFFF" stroke="#1D3557" stroke-width="4"/>
+    <circle cx="100" cy="92" r="7" fill="#1D3557"/>
+    <circle cx="156" cy="92" r="7" fill="#1D3557"/>
+    <circle cx="97" cy="88" r="3" fill="#FFFFFF"/>
+    <circle cx="153" cy="88" r="3" fill="#FFFFFF"/>
+    <circle cx="74" cy="108" r="7" fill="#FF9CD4" opacity="0.72"/>
+    <circle cx="182" cy="108" r="7" fill="#FF9CD4" opacity="0.72"/>
+    <path d="M110 112q18 14 36 0" fill="none" stroke="#1D3557" stroke-width="4.5" stroke-linecap="round"/>
+  </g>
+  <rect id="word-safe-zone" x="56.32" y="130.56" width="143.36" height="76.8" rx="18" fill="none" opacity="0"/>
+</svg>

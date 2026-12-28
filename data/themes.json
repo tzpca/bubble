@@ -1,0 +1,105 @@
+{
+  "themes": [
+    {
+      "id": "pop-bubbles",
+      "label": "Pop Bubbles",
+      "sprites": [
+        "assets/sprites/bubbles/bubble-blue.svg",
+        "assets/sprites/bubbles/bubble-pink.svg",
+        "assets/sprites/bubbles/bubble-mint.svg",
+        "assets/sprites/bubbles/bubble-sunny.svg"
+      ],
+      "hitSprite": null,
+      "hitEffects": [
+        "assets/fx/bubbles/pop-burst.svg"
+      ],
+      "motionPattern": "float-up",
+      "hitAnimation": "pop-burst",
+      "sfx": {
+        "hit": "hit-bubble",
+        "spawn": null
+      },
+      "defaultBackgroundId": "sunlit-meadow",
+      "baseSpeed": 60,
+      "elementAspect": 1,
+      "wordLabel": {
+        "x": 0.5,
+        "y": 0.53,
+        "w": 0.62,
+        "h": 0.4,
+        "color": "#1D3557",
+        "badge": false
+      },
+      "cssVars": {
+        "--element-shadow": "rgba(39, 174, 247, 0.25)"
+      }
+    },
+    {
+      "id": "squish-mosquitos",
+      "label": "Squish Mosquitos",
+      "sprites": [
+        "assets/sprites/mosquitos/mosquito-left.svg",
+        "assets/sprites/mosquitos/mosquito-right.svg"
+      ],
+      "hitSprite": "assets/sprites/mosquitos/mosquito-squished.svg",
+      "hitEffects": [
+        "assets/fx/mosquitos/splat.svg",
+        "assets/fx/mosquitos/dizzy-stars.svg"
+      ],
+      "motionPattern": "zigzag-buzz",
+      "hitAnimation": "squish-splat",
+      "sfx": {
+        "hit": "hit-mosquito",
+        "spawn": null
+      },
+      "defaultBackgroundId": "twilight-pond",
+      "baseSpeed": 70,
+      "elementAspect": 1,
+      "wordLabel": {
+        "x": 0.5,
+        "y": 0.6,
+        "w": 0.56,
+        "h": 0.34,
+        "color": "#1D3557",
+        "badge": true
+      },
+      "cssVars": {
+        "--element-shadow": "rgba(44, 62, 110, 0.24)"
+      }
+    },
+    {
+      "id": "scare-monsters",
+      "label": "Scare Monsters",
+      "sprites": [
+        "assets/sprites/monsters/monster-purple.svg",
+        "assets/sprites/monsters/monster-teal.svg",
+        "assets/sprites/monsters/monster-orange.svg"
+      ],
+      "hitSprite": "assets/sprites/monsters/monster-surprised.svg",
+      "hitEffects": [
+        "assets/fx/monsters/poof-cloud.svg",
+        "assets/fx/monsters/confetti.svg"
+      ],
+      "motionPattern": "hop-peek",
+      "hitAnimation": "surprise-poof",
+      "sfx": {
+        "hit": "hit-monster",
+        "spawn": null
+      },
+      "defaultBackgroundId": "cozy-castle",
+      "baseSpeed": 55,
+      "elementAspect": 1,
+      "wordLabel": {
+        "x": 0.5,
+        "y": 0.66,
+        "w": 0.56,
+        "h": 0.3,
+        "color": "#1D3557",
+        "badge": true
+      },
+      "cssVars": {
+        "--element-shadow": "rgba(116, 78, 178, 0.22)"
+      }
+    }
+  ]
+}
