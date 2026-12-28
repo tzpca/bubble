@@ -386,7 +386,7 @@ test("Step 10, 11, 12, 13: Legibility >=96px, rounds & celebration, Endless, aud
   const errors = attachErrorCollectors(page, true);
 
   // Block one audio file to verify synth fallback produces zero errors (AC-35)
-  await page.route("**/assets/audio/sfx-bubble-pop.mp3", (route) => route.abort());
+  await page.route("**/assets/audio/sfx-bubble-pop.*", (route) => route.abort());
 
   // Complete a 5-match round on Colors deck (6-letter words) & check hit boxes >= 96px (AC-31, AC-32)
   await page.goto("game.html?theme=pop-bubbles&deck=colors&round=5&count=5&seed=31");

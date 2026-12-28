@@ -1,19 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
-  <title>Surprised Friendly Monster</title>
-  <g id="arms">
-    <ellipse cx="38" cy="102" rx="18" ry="13" transform="rotate(35 38 102)" fill="#9775FA" stroke="#1D3557" stroke-width="4.5"/>
-    <ellipse cx="218" cy="102" rx="18" ry="13" transform="rotate(-35 218 102)" fill="#9775FA" stroke="#1D3557" stroke-width="4.5"/>
+  <title>Surprised friendly cartoon monster</title>
+  <defs>
+    <radialGradient id="monsterSurprisedBody" cx="42%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#D6C2FF"/>
+      <stop offset="58%" stop-color="#B18CFE"/>
+      <stop offset="100%" stop-color="#8A60EB"/>
+    </radialGradient>
+    <linearGradient id="monsterSurprisedBelly" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F7F3FF"/>
+    </linearGradient>
+    <filter id="monsterSurprisedShadow" x="-14%" y="-14%" width="128%" height="132%">
+      <feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#4A2B8F" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <g filter="url(#monsterSurprisedShadow)">
+    <!-- Surprise exclamation sparks above head -->
+    <g id="highlight" stroke="#FFD447" stroke-width="5" stroke-linecap="round">
+      <line x1="128" y1="8" x2="128" y2="22"/>
+      <line x1="108" y1="14" x2="115" y2="25"/>
+      <line x1="148" y1="14" x2="141" y2="25"/>
+    </g>
+
+    <!-- Cute horns -->
+    <g id="horns">
+      <path d="M84 56 C70 30 74 14 90 18 C100 20 104 38 106 50 Z" fill="#FFD447" stroke="#5A39A8" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M172 56 C186 30 182 14 166 18 C156 20 152 38 150 50 Z" fill="#FFD447" stroke="#5A39A8" stroke-width="5" stroke-linejoin="round"/>
+    </g>
+
+    <!-- Arms flung happily up in surprise & stubby feet -->
+    <g id="limbs">
+      <ellipse cx="88" cy="228" rx="24" ry="15" fill="#8A60EB" stroke="#5A39A8" stroke-width="5"/>
+      <ellipse cx="168" cy="228" rx="24" ry="15" fill="#8A60EB" stroke="#5A39A8" stroke-width="5"/>
+      <!-- Left arm up -->
+      <path d="M48 118 C20 96 14 70 30 62 C44 56 54 76 58 96 Z" fill="#B18CFE" stroke="#5A39A8" stroke-width="5" stroke-linejoin="round"/>
+      <!-- Right arm up -->
+      <path d="M208 118 C236 96 242 70 226 62 C212 56 202 76 198 96 Z" fill="#B18CFE" stroke="#5A39A8" stroke-width="5" stroke-linejoin="round"/>
+    </g>
+
+    <!-- Same body footprint as idle monsters -->
+    <g id="body">
+      <path d="M128 38 C184 38 214 84 214 146 C214 204 184 226 128 226 C72 226 42 204 42 146 C42 84 72 38 128 38 Z" fill="url(#monsterSurprisedBody)" stroke="#5A39A8" stroke-width="5.5"/>
+      <!-- Plain pale rounded belly patch keeping safe zone crystal clear -->
+      <rect x="50" y="125" width="156" height="87" rx="40" ry="40" fill="url(#monsterSurprisedBelly)" stroke="#E3D7FF" stroke-width="3.5"/>
+    </g>
+
+    <!-- Surprised "you found me!" face in upper half -->
+    <g id="face">
+      <!-- Raised brows -->
+      <path d="M80 58 Q96 48 110 56" fill="none" stroke="#1D3557" stroke-width="4" stroke-linecap="round"/>
+      <path d="M146 56 Q160 48 176 58" fill="none" stroke="#1D3557" stroke-width="4" stroke-linecap="round"/>
+
+      <!-- Extra wide surprised eyes -->
+      <circle cx="96" cy="82" r="19" fill="#FFFFFF" stroke="#1D3557" stroke-width="3.5"/>
+      <circle cx="97" cy="82" r="8" fill="#1D3557"/>
+      <circle cx="94" cy="78.5" r="3.4" fill="#FFFFFF"/>
+
+      <circle cx="160" cy="82" r="19" fill="#FFFFFF" stroke="#1D3557" stroke-width="3.5"/>
+      <circle cx="159" cy="82" r="8" fill="#1D3557"/>
+      <circle cx="156" cy="78.5" r="3.4" fill="#FFFFFF"/>
+
+      <!-- Rosy cheeks -->
+      <ellipse cx="70" cy="100" rx="8.5" ry="5" fill="#FF9CD4" opacity="0.85"/>
+      <ellipse cx="186" cy="100" rx="8.5" ry="5" fill="#FF9CD4" opacity="0.85"/>
+
+      <!-- Cute open "o" mouth -->
+      <ellipse cx="128" cy="107" rx="11" ry="13" fill="#1D3557"/>
+      <ellipse cx="128" cy="113" rx="6.5" ry="4.5" fill="#FF8FC7"/>
+    </g>
   </g>
-  <g id="body">
-    <rect x="46" y="48" width="164" height="178" rx="76" fill="#B18CFE" stroke="#1D3557" stroke-width="5"/>
-    <rect x="54" y="128" width="148" height="82" rx="34" fill="#FFFDF8" stroke="#E8E4F8" stroke-width="3"/>
-  </g>
-  <g id="face">
-    <circle cx="96" cy="86" r="19" fill="#FFFFFF" stroke="#1D3557" stroke-width="4"/>
-    <circle cx="160" cy="86" r="19" fill="#FFFFFF" stroke="#1D3557" stroke-width="4"/>
-    <circle cx="96" cy="86" r="8" fill="#1D3557"/>
-    <circle cx="160" cy="86" r="8" fill="#1D3557"/>
-    <circle cx="128" cy="112" r="10" fill="#FF7857" stroke="#1D3557" stroke-width="4"/>
-  </g>
-  <rect id="word-safe-zone" x="56.32" y="130.56" width="143.36" height="76.8" rx="18" fill="none" opacity="0"/>
+  <rect id="word-safe-zone" x="56.32" y="130.56" width="143.36" height="76.8" opacity="0"/>
 </svg>

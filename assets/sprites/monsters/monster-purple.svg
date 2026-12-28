@@ -1,33 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
-  <title>Friendly Purple Monster</title>
+  <title>Friendly purple cartoon monster</title>
   <defs>
-    <linearGradient id="monPurpleFill" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#C8B6FF"/>
-      <stop offset="100%" stop-color="#9775FA"/>
+    <radialGradient id="monsterPurpleBody" cx="42%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#D2B8FF"/>
+      <stop offset="58%" stop-color="#A87EFF"/>
+      <stop offset="100%" stop-color="#8456E8"/>
+    </radialGradient>
+    <linearGradient id="monsterPurpleBelly" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F7F3FF"/>
     </linearGradient>
+    <filter id="monsterPurpleShadow" x="-14%" y="-14%" width="128%" height="132%">
+      <feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#4A2B8F" flood-opacity="0.18"/>
+    </filter>
   </defs>
-  <g id="horns">
-    <path d="M76 66C66 36 86 24 100 50z" fill="#FFD147" stroke="#1D3557" stroke-width="4.5" stroke-linejoin="round"/>
-    <path d="M180 66C190 36 170 24 156 50z" fill="#FFD147" stroke="#1D3557" stroke-width="4.5" stroke-linejoin="round"/>
+  <g filter="url(#monsterPurpleShadow)">
+    <!-- Cute rounded horns -->
+    <g id="horns">
+      <path d="M84 56 C70 30 74 14 90 18 C100 20 104 38 106 50 Z" fill="#FFD447" stroke="#5A39A8" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M172 56 C186 30 182 14 166 18 C156 20 152 38 150 50 Z" fill="#FFD447" stroke="#5A39A8" stroke-width="5" stroke-linejoin="round"/>
+    </g>
+
+    <!-- Stubby feet & small arms -->
+    <g id="limbs">
+      <ellipse cx="88" cy="228" rx="24" ry="15" fill="#8456E8" stroke="#5A39A8" stroke-width="5"/>
+      <ellipse cx="168" cy="228" rx="24" ry="15" fill="#8456E8" stroke="#5A39A8" stroke-width="5"/>
+      <path d="M48 136 C24 144 20 166 36 174 C48 180 56 168 58 156 Z" fill="#A87EFF" stroke="#5A39A8" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M208 136 C232 144 236 166 220 174 C208 180 200 168 198 156 Z" fill="#A87EFF" stroke="#5A39A8" stroke-width="5" stroke-linejoin="round"/>
+    </g>
+
+    <!-- Chubby rounded monster body -->
+    <g id="body">
+      <path d="M128 38 C184 38 214 84 214 146 C214 204 184 226 128 226 C72 226 42 204 42 146 C42 84 72 38 128 38 Z" fill="url(#monsterPurpleBody)" stroke="#5A39A8" stroke-width="5.5"/>
+      <!-- Soft top glossy highlight -->
+      <path d="M96 54 Q128 46 160 54" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity="0.45"/>
+      <!-- Plain pale rounded belly patch covering the full word safe zone -->
+      <rect x="50" y="125" width="156" height="87" rx="40" ry="40" fill="url(#monsterPurpleBelly)" stroke="#E3D7FF" stroke-width="3.5"/>
+    </g>
+
+    <!-- Cute goofy face in upper half (strictly above y=122) -->
+    <g id="face">
+      <circle cx="96" cy="84" r="16" fill="#FFFFFF" stroke="#1D3557" stroke-width="3.5"/>
+      <circle cx="99" cy="84" r="8.5" fill="#1D3557"/>
+      <circle cx="95.5" cy="80.5" r="3.4" fill="#FFFFFF"/>
+
+      <circle cx="160" cy="84" r="16" fill="#FFFFFF" stroke="#1D3557" stroke-width="3.5"/>
+      <circle cx="157" cy="84" r="8.5" fill="#1D3557"/>
+      <circle cx="153.5" cy="80.5" r="3.4" fill="#FFFFFF"/>
+
+      <!-- Rosy cheeks -->
+      <ellipse cx="74" cy="100" rx="9" ry="5.5" fill="#FF9CD4" opacity="0.85"/>
+      <ellipse cx="182" cy="100" rx="9" ry="5.5" fill="#FF9CD4" opacity="0.85"/>
+
+      <!-- Big happy smile with one cute little tooth -->
+      <path d="M104 103 Q128 122 152 103 Z" fill="#1D3557" stroke="#1D3557" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M118 114 Q128 120 138 114 Q128 110 118 114 Z" fill="#FF8FC7"/>
+      <path d="M113 104 L117 112 L123 104 Z" fill="#FFFFFF"/>
+    </g>
   </g>
-  <g id="arms">
-    <ellipse cx="44" cy="148" rx="18" ry="13" transform="rotate(-20 44 148)" fill="#9775FA" stroke="#1D3557" stroke-width="4.5"/>
-    <ellipse cx="212" cy="148" rx="18" ry="13" transform="rotate(20 212 148)" fill="#9775FA" stroke="#1D3557" stroke-width="4.5"/>
-  </g>
-  <g id="body">
-    <rect x="46" y="48" width="164" height="178" rx="76" fill="url(#monPurpleFill)" stroke="#1D3557" stroke-width="5"/>
-    <rect x="54" y="128" width="148" height="82" rx="34" fill="#FFFDF8" stroke="#E8E4F8" stroke-width="3"/>
-  </g>
-  <g id="face">
-    <circle cx="98" cy="92" r="16" fill="#FFFFFF" stroke="#1D3557" stroke-width="4"/>
-    <circle cx="158" cy="92" r="16" fill="#FFFFFF" stroke="#1D3557" stroke-width="4"/>
-    <circle cx="100" cy="92" r="7" fill="#1D3557"/>
-    <circle cx="156" cy="92" r="7" fill="#1D3557"/>
-    <circle cx="97" cy="88" r="3" fill="#FFFFFF"/>
-    <circle cx="153" cy="88" r="3" fill="#FFFFFF"/>
-    <circle cx="74" cy="108" r="7" fill="#FF9CD4" opacity="0.72"/>
-    <circle cx="182" cy="108" r="7" fill="#FF9CD4" opacity="0.72"/>
-    <path d="M110 112q18 14 36 0" fill="none" stroke="#1D3557" stroke-width="4.5" stroke-linecap="round"/>
-  </g>
-  <rect id="word-safe-zone" x="56.32" y="130.56" width="143.36" height="76.8" rx="18" fill="none" opacity="0"/>
+  <rect id="word-safe-zone" x="56.32" y="130.56" width="143.36" height="76.8" opacity="0"/>
 </svg>

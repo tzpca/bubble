@@ -59,12 +59,14 @@ if (audioData && audioData.sfx && audioData.music && audioData.music.tracks) {
   for (const [k, v] of Object.entries(audioData.sfx)) {
     sfxKeys.add(k);
     mustExist(v.src, `audio.json:sfx.${k}`);
+    if (v.srcAlt) mustExist(v.srcAlt, `audio.json:sfx.${k}.srcAlt`);
   }
   if (!audioData.music.tracks[audioData.music.default]) {
     fail(`audio.json music.default "${audioData.music.default}" not in tracks`);
   }
   for (const [k, v] of Object.entries(audioData.music.tracks)) {
     mustExist(v.src, `audio.json:music.${k}`);
+    if (v.srcAlt) mustExist(v.srcAlt, `audio.json:music.${k}.srcAlt`);
   }
 } else {
   fail("data/audio.json missing sfx or music.tracks");

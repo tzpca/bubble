@@ -1,22 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
-  <title>Starry Space Background</title>
+  <title>Calm starry space with smiling moon and ringed planet</title>
   <defs>
-    <linearGradient id="bgSpaceSky" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#141A3B"/>
-      <stop offset="60%" stop-color="#222C63"/>
-      <stop offset="100%" stop-color="#19214D"/>
+    <linearGradient id="bgStarrySpaceSky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#141C42"/>
+      <stop offset="55%" stop-color="#1E2A5E"/>
+      <stop offset="100%" stop-color="#2B3773"/>
     </linearGradient>
+    <radialGradient id="bgStarrySpaceNebulaLeft" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#B18CFE" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#B18CFE" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgStarrySpaceNebulaRight" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#4BC4FF" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#4BC4FF" stop-opacity="0"/>
+    </radialGradient>
   </defs>
-  <rect width="1600" height="900" fill="url(#bgSpaceSky)"/>
-  <circle cx="1410" cy="170" r="68" fill="#FF9CD4" opacity="0.85"/>
-  <ellipse cx="1410" cy="174" rx="112" ry="22" transform="rotate(-16 1410 174)" fill="none" stroke="#FFE066" stroke-width="10" opacity="0.8"/>
-  <g fill="#FFF9D6" opacity="0.8">
-    <circle cx="120" cy="140" r="5"/>
-    <circle cx="280" cy="220" r="4"/>
-    <circle cx="180" cy="760" r="5"/>
-    <circle cx="1460" cy="720" r="5"/>
-    <circle cx="1240" cy="120" r="4"/>
-    <circle cx="420" cy="95" r="3"/>
-    <circle cx="1100" cy="810" r="4"/>
+  <g id="sky">
+    <rect width="1600" height="900" fill="url(#bgStarrySpaceSky)"/>
+    <!-- Gentle nebula washes near edges -->
+    <ellipse cx="220" cy="680" rx="340" ry="220" fill="url(#bgStarrySpaceNebulaLeft)"/>
+    <ellipse cx="1380" cy="240" rx="340" ry="220" fill="url(#bgStarrySpaceNebulaRight)"/>
+  </g>
+  <g id="stars">
+    <!-- Soft stars mostly around edges & top/bottom, keeping middle calm -->
+    <circle cx="96" cy="96" r="3.5" fill="#FFF8D6" opacity="0.85"/>
+    <circle cx="340" cy="64" r="3" fill="#B8EBFF" opacity="0.8"/>
+    <circle cx="620" cy="58" r="3.5" fill="#FFF8D6" opacity="0.75"/>
+    <circle cx="820" cy="78" r="4" fill="#FFD447" opacity="0.8"/>
+    <circle cx="1040" cy="54" r="3" fill="#FF9CD4" opacity="0.75"/>
+    <circle cx="1260" cy="86" r="3.5" fill="#FFF8D6" opacity="0.8"/>
+    <circle cx="1510" cy="110" r="3" fill="#B8EBFF" opacity="0.8"/>
+    <circle cx="84" cy="460" r="3" fill="#FFF8D6" opacity="0.7"/>
+    <circle cx="1520" cy="490" r="3.5" fill="#FFF8D6" opacity="0.75"/>
+    <circle cx="160" cy="790" r="3.5" fill="#FFD447" opacity="0.75"/>
+    <circle cx="520" cy="842" r="3" fill="#B8EBFF" opacity="0.7"/>
+    <circle cx="1090" cy="836" r="3" fill="#FF9CD4" opacity="0.7"/>
+    <circle cx="1460" cy="780" r="3.5" fill="#FFF8D6" opacity="0.75"/>
+    <!-- A few gentle 4-point sparkle stars near corners -->
+    <path d="M440 110 Q443 120 453 123 Q443 126 440 136 Q437 126 427 123 Q437 120 440 110 Z" fill="#FFD447" opacity="0.8"/>
+    <path d="M1210 790 Q1213 799 1222 802 Q1213 805 1210 814 Q1207 805 1198 802 Q1207 799 1210 790 Z" fill="#4BC4FF" opacity="0.75"/>
+  </g>
+  <g id="celestial">
+    <!-- Cute smiling crescent moon upper-left -->
+    <g transform="translate(170 162)">
+      <circle cx="0" cy="0" r="58" fill="#FFE680"/>
+      <circle cx="-24" cy="-22" r="10" fill="#F7D560" opacity="0.65"/>
+      <circle cx="26" cy="-18" r="7" fill="#F7D560" opacity="0.65"/>
+      <circle cx="22" cy="24" r="9" fill="#F7D560" opacity="0.55"/>
+      <circle cx="-18" cy="-4" r="5" fill="#1D3557"/>
+      <circle cx="16" cy="-4" r="5" fill="#1D3557"/>
+      <circle cx="-19.5" cy="-5.8" r="1.8" fill="#FFFFFF"/>
+      <circle cx="14.5" cy="-5.8" r="1.8" fill="#FFFFFF"/>
+      <ellipse cx="-27" cy="7" rx="6.5" ry="4" fill="#FF9CD4" opacity="0.8"/>
+      <ellipse cx="25" cy="7" rx="6.5" ry="4" fill="#FF9CD4" opacity="0.8"/>
+      <path d="M-10 8 Q-1 18 8 8" fill="none" stroke="#1D3557" stroke-width="3.6" stroke-linecap="round"/>
+    </g>
+    <!-- Pastel ringed Saturn planet upper-right -->
+    <g transform="translate(1418 176) rotate(-16)">
+      <ellipse cx="0" cy="0" rx="92" ry="22" fill="none" stroke="#FFD447" stroke-width="11" opacity="0.85"/>
+      <circle cx="0" cy="0" r="46" fill="#FF9CD4"/>
+      <path d="M-42 -10 Q0 -2 42 -10" fill="none" stroke="#FFBDE2" stroke-width="7" stroke-linecap="round" opacity="0.7"/>
+      <path d="M-92 0 A92 22 0 0 0 92 0" fill="none" stroke="#FFD447" stroke-width="11" stroke-linecap="round"/>
+    </g>
+    <!-- Subtle dark indigo moon horizon at very bottom -->
+    <path d="M0 848 Q800 796 1600 848 L1600 900 L0 900 Z" fill="#232E63"/>
+    <ellipse cx="320" cy="870" rx="34" ry="10" fill="#1B2552"/>
+    <ellipse cx="810" cy="862" rx="42" ry="11" fill="#1B2552"/>
+    <ellipse cx="1310" cy="874" rx="32" ry="9" fill="#1B2552"/>
   </g>
 </svg>

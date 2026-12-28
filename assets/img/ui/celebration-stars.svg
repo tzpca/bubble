@@ -1,10 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 256">
-  <title>Celebration Stars</title>
-  <circle cx="92" cy="64" r="10" fill="#4BC4FF"/>
-  <circle cx="422" cy="70" r="10" fill="#FF8FC7"/>
-  <circle cx="152" cy="204" r="8" fill="#5FE3A1"/>
-  <circle cx="364" cy="202" r="9" fill="#B18CFE"/>
-  <path d="M150 66l11 23 25 4-18 17 4 25-22-12-22 12 4-25-18-17 25-4z" fill="#FFD147" stroke="#D88E0B" stroke-width="5" stroke-linejoin="round"/>
-  <path d="M362 66l11 23 25 4-18 17 4 25-22-12-22 12 4-25-18-17 25-4z" fill="#FFD147" stroke="#D88E0B" stroke-width="5" stroke-linejoin="round"/>
-  <path d="M256 26l19 39 43 6-31 30 7 43-38-20-38 20 7-43-31-30 43-6z" fill="#FFE066" stroke="#D88E0B" stroke-width="6" stroke-linejoin="round"/>
+  <title>Celebration cluster of happy stars and confetti</title>
+  <defs>
+    <linearGradient id="celebrationStarsGoldBig" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFEE85"/>
+      <stop offset="55%" stop-color="#FFD147"/>
+      <stop offset="100%" stop-color="#F5AD18"/>
+    </linearGradient>
+    <linearGradient id="celebrationStarsGoldSide" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFF099"/>
+      <stop offset="100%" stop-color="#FFBE2E"/>
+    </linearGradient>
+    <filter id="celebrationStarsShadow" x="-12%" y="-12%" width="124%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="7" flood-color="#B87A0B" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <g id="confetti">
+    <!-- Festive ribbons & dots -->
+    <path d="M58 148 Q38 118 54 90" fill="none" stroke="#4BC4FF" stroke-width="7" stroke-linecap="round"/>
+    <path d="M454 148 Q474 118 458 90" fill="none" stroke="#FF8FC7" stroke-width="7" stroke-linecap="round"/>
+    <path d="M188 46 Q204 24 226 32" fill="none" stroke="#5FE3A1" stroke-width="6.5" stroke-linecap="round"/>
+    <path d="M324 46 Q308 24 286 32" fill="none" stroke="#B18CFE" stroke-width="6.5" stroke-linecap="round"/>
+    <rect x="86" y="46" width="22" height="11" rx="5.5" transform="rotate(-24 97 51)" fill="#FF7857"/>
+    <rect x="404" y="46" width="22" height="11" rx="5.5" transform="rotate(24 415 51)" fill="#27AEF7"/>
+    <rect x="64" y="198" width="20" height="10" rx="5" transform="rotate(26 74 203)" fill="#5FE3A1"/>
+    <rect x="428" y="198" width="20" height="10" rx="5" transform="rotate(-26 438 203)" fill="#FFD447"/>
+    <circle cx="156" cy="76" r="8" fill="#FF8FC7"/>
+    <circle cx="356" cy="76" r="8" fill="#4BC4FF"/>
+    <circle cx="190" cy="220" r="7" fill="#B18CFE"/>
+    <circle cx="322" cy="220" r="7" fill="#FF7857"/>
+    <!-- 4-point sparkles -->
+    <path d="M44 56 Q47 66 57 69 Q47 72 44 82 Q41 72 31 69 Q41 66 44 56 Z" fill="#FFD447"/>
+    <path d="M468 56 Q471 66 481 69 Q471 72 468 82 Q465 72 455 69 Q465 66 468 56 Z" fill="#FFD447"/>
+    <path d="M256 12 Q259 22 269 25 Q259 28 256 38 Q253 28 243 25 Q253 22 256 12 Z" fill="#4BC4FF"/>
+  </g>
+  <g id="stars" filter="url(#celebrationStarsShadow)">
+    <!-- Left flanking star -->
+    <g transform="translate(132 146) rotate(-14)">
+      <path d="M0 -62 L17.5 -22 L60 -16.5 L28.5 13 L36.5 55 L0 34.5 L-36.5 55 L-28.5 13 L-60 -16.5 L-17.5 -22 Z" fill="url(#celebrationStarsGoldSide)" stroke="#D88E0B" stroke-width="5.5" stroke-linejoin="round"/>
+      <circle cx="-12" cy="-2" r="4.5" fill="#1D3557"/>
+      <circle cx="12" cy="-2" r="4.5" fill="#1D3557"/>
+      <circle cx="-13.5" cy="-3.5" r="1.6" fill="#FFFFFF"/>
+      <circle cx="10.5" cy="-3.5" r="1.6" fill="#FFFFFF"/>
+      <path d="M-8 10 Q0 18 8 10" fill="none" stroke="#1D3557" stroke-width="3.6" stroke-linecap="round"/>
+    </g>
+    <!-- Right flanking star -->
+    <g transform="translate(380 146) rotate(14)">
+      <path d="M0 -62 L17.5 -22 L60 -16.5 L28.5 13 L36.5 55 L0 34.5 L-36.5 55 L-28.5 13 L-60 -16.5 L-17.5 -22 Z" fill="url(#celebrationStarsGoldSide)" stroke="#D88E0B" stroke-width="5.5" stroke-linejoin="round"/>
+      <circle cx="-12" cy="-2" r="4.5" fill="#1D3557"/>
+      <circle cx="12" cy="-2" r="4.5" fill="#1D3557"/>
+      <circle cx="-13.5" cy="-3.5" r="1.6" fill="#FFFFFF"/>
+      <circle cx="10.5" cy="-3.5" r="1.6" fill="#FFFFFF"/>
+      <path d="M-8 10 Q0 18 8 10" fill="none" stroke="#1D3557" stroke-width="3.6" stroke-linecap="round"/>
+    </g>
+    <!-- Center hero happy star -->
+    <g transform="translate(256 132)">
+      <path d="M0 -88 L25 -31 L86 -23 L40 19 L52 79 L0 49 L-52 79 L-40 19 L-86 -23 L-25 -31 Z" fill="url(#celebrationStarsGoldBig)" stroke="#D88E0B" stroke-width="6.5" stroke-linejoin="round"/>
+      <!-- Gloss highlight -->
+      <path d="M-12 -50 L0 -70 L12 -50" fill="none" stroke="#FFF9D6" stroke-width="5" stroke-linecap="round" opacity="0.8"/>
+      <!-- Kawaii happy face -->
+      <circle cx="-18" cy="-4" r="6.5" fill="#1D3557"/>
+      <circle cx="18" cy="-4" r="6.5" fill="#1D3557"/>
+      <circle cx="-20" cy="-6.2" r="2.4" fill="#FFFFFF"/>
+      <circle cx="16" cy="-6.2" r="2.4" fill="#FFFFFF"/>
+      <ellipse cx="-30" cy="8" rx="7" ry="4.5" fill="#FF8FC7" opacity="0.85"/>
+      <ellipse cx="30" cy="8" rx="7" ry="4.5" fill="#FF8FC7" opacity="0.85"/>
+      <path d="M-13 11 Q0 24 13 11" fill="none" stroke="#1D3557" stroke-width="4.5" stroke-linecap="round"/>
+    </g>
+  </g>
 </svg>

@@ -49,6 +49,17 @@ export function createAudioManager(audioRegistry, initialSettings) {
     }
   }
 
+  async function loadEntry(entry) {
+    if (!entry) return null;
+    const primary = await loadBuffer(entry.src);
+    if (primary) return { buffer: primary, src: entry.src };
+    if (entry.srcAlt && entry.srcAlt !== entry.src) {
+      const alt = await loadBuffer(entry.srcAlt);
+      if (alt) return { buffer: alt, src: entry.srcAlt };
+    }
+    return null;
+  }
+
   function playSynth(preset, volume = 0.7) {
     const ac = getContext();
     if (!ac || !preset || preset === "none") return;
@@ -146,7 +157,8 @@ export function createAudioManager(audioRegistry, initialSettings) {
     const ac = getContext();
     const vol = entry.volume ?? 0.8;
 
-    const buf = await loadBuffer(entry.src);
+    const loaded = await loadEntry(entry);
+    const buf = loaded && loaded.buffer;
     if (buf && ac) {
       try {
         const srcNode = ac.createBufferSource();
@@ -156,7 +168,7 @@ export function createAudioManager(audioRegistry, initialSettings) {
         srcNode.connect(g);
         g.connect(ac.destination);
         srcNode.start(0);
-        return { played: true, fallback: false, key, src: entry.src };
+        return { played: true, fallback: false, key, src: loaded.src };
       } catch {
         // Fall through to synth
       }
@@ -194,7 +206,8 @@ export function createAudioManager(audioRegistry, initialSettings) {
     if (!ac) return;
 
     bgmStarted = true;
-    const buf = await loadBuffer(track.src);
+    const loaded = await loadEntry(track);
+    const buf = loaded && loaded.buffer;
     if (!buf || !state.music) return;
 
     stopMusic();

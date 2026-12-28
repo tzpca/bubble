@@ -1,40 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
-  <title>Cute Mosquito Flying Left</title>
+  <title>Cute cartoon mosquito flying left</title>
   <defs>
-    <linearGradient id="mosqLeftBody" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#9B8BFF"/>
-      <stop offset="100%" stop-color="#6B5CE7"/>
-    </linearGradient>
-    <linearGradient id="mosqLeftWing" x1="0%" y1="0%" x2="100%" y2="100%">
+    <radialGradient id="mosquitoLeftBody" cx="42%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#B9B4FF"/>
+      <stop offset="65%" stop-color="#8B84F2"/>
+      <stop offset="100%" stop-color="#6B64D6"/>
+    </radialGradient>
+    <radialGradient id="mosquitoLeftHead" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#C8C4FF"/>
+      <stop offset="70%" stop-color="#9690F5"/>
+      <stop offset="100%" stop-color="#7670DC"/>
+    </radialGradient>
+    <linearGradient id="mosquitoLeftWing" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95"/>
-      <stop offset="100%" stop-color="#CBEFFF" stop-opacity="0.8"/>
+      <stop offset="55%" stop-color="#D7F3FF" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#9CE0FF" stop-opacity="0.74"/>
     </linearGradient>
+    <linearGradient id="mosquitoLeftBelly" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F6F8FF"/>
+    </linearGradient>
+    <filter id="mosquitoLeftShadow" x="-14%" y="-14%" width="128%" height="132%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#1D3557" flood-opacity="0.16"/>
+    </filter>
   </defs>
-  <g>
-    <g id="wings">
-      <ellipse cx="102" cy="64" rx="46" ry="26" transform="rotate(-24 102 64)" fill="url(#mosqLeftWing)" stroke="#68C8F8" stroke-width="4"/>
-      <ellipse cx="164" cy="66" rx="42" ry="24" transform="rotate(22 164 66)" fill="url(#mosqLeftWing)" stroke="#68C8F8" stroke-width="4"/>
-    </g>
-    <g id="legs" stroke="#1D3557" stroke-width="4.5" stroke-linecap="round" fill="none">
-      <path d="M84 196l-18 28"/>
-      <path d="M128 206v24"/>
-      <path d="M172 196l18 28"/>
-      <path d="M52 104L24 114" stroke="#FF7857" stroke-width="5"/>
-    </g>
-    <g id="body">
-      <ellipse cx="128" cy="144" rx="84" ry="74" fill="url(#mosqLeftBody)" stroke="#1D3557" stroke-width="5"/>
-      <ellipse cx="128" cy="154" rx="72" ry="44" fill="#FFFDF8" stroke="#E0D8FF" stroke-width="3"/>
-    </g>
-    <g id="face">
-      <circle cx="96" cy="96" r="18" fill="#FFFFFF" stroke="#1D3557" stroke-width="4"/>
-      <circle cx="144" cy="96" r="18" fill="#FFFFFF" stroke="#1D3557" stroke-width="4"/>
-      <circle cx="91" cy="96" r="7" fill="#1D3557"/>
-      <circle cx="139" cy="96" r="7" fill="#1D3557"/>
-      <circle cx="88" cy="92" r="3" fill="#FFFFFF"/>
-      <circle cx="136" cy="92" r="3" fill="#FFFFFF"/>
-      <circle cx="72" cy="108" r="6" fill="#FF9CD4" opacity="0.7"/>
-      <circle cx="168" cy="108" r="6" fill="#FF9CD4" opacity="0.7"/>
+  <g filter="url(#mosquitoLeftShadow)">
+    <g>
+      <!-- Back wing -->
+      <g id="wings">
+        <path d="M138 92 C142 36 188 18 206 42 C222 64 196 102 156 104 Z" fill="url(#mosquitoLeftWing)" stroke="#6AC4F0" stroke-width="4" stroke-linejoin="round"/>
+        <path d="M150 86 C166 64 184 54 194 48" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" opacity="0.8"/>
+        <!-- Front wing -->
+        <path d="M126 96 C126 42 158 18 178 36 C196 52 174 96 142 102 Z" fill="url(#mosquitoLeftWing)" stroke="#4BC4FF" stroke-width="4" stroke-linejoin="round"/>
+        <path d="M138 86 C148 64 160 50 170 44" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" opacity="0.9"/>
+      </g>
+
+      <!-- Cute thin cartoon legs strictly below safe zone (y > 202) -->
+      <g id="legs" fill="none" stroke="#4D489E" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M92 206 L82 228 L68 232"/>
+        <path d="M126 212 L124 234 L112 239"/>
+        <path d="M162 206 L172 228 L186 232"/>
+      </g>
+
+      <!-- Plump cartoon body -->
+      <g id="body">
+        <!-- Cute little stinger tail on the back -->
+        <path d="M214 148 Q236 144 240 156 Q234 168 212 166 Z" fill="#7C75E6" stroke="#4D489E" stroke-width="4.5" stroke-linejoin="round"/>
+        <!-- Round plump torso -->
+        <ellipse cx="128" cy="154" rx="92" ry="62" fill="url(#mosquitoLeftBody)" stroke="#4D489E" stroke-width="5.5"/>
+        <!-- Soft top stripes near edges only, keeping belly patch totally clean -->
+        <path d="M192 114 C205 128 209 148 206 168" fill="none" stroke="#625BC7" stroke-width="8" stroke-linecap="round" opacity="0.45"/>
+        <!-- Plain pale rounded belly patch covering the full word safe zone -->
+        <rect x="49" y="105" width="158" height="97" rx="44" ry="44" fill="url(#mosquitoLeftBelly)" stroke="#DDE2FF" stroke-width="3.5"/>
+      </g>
+
+      <!-- Cute head perched upper-left, strictly above safe zone (y <= 104) -->
+      <g id="face">
+        <!-- Silly antennae -->
+        <path d="M68 42 Q58 22 44 24" fill="none" stroke="#4D489E" stroke-width="4.5" stroke-linecap="round"/>
+        <circle cx="43" cy="24" r="6" fill="#FFD447" stroke="#4D489E" stroke-width="3.5"/>
+        <path d="M88 38 Q86 18 76 16" fill="none" stroke="#4D489E" stroke-width="4.5" stroke-linecap="round"/>
+        <circle cx="75" cy="16" r="5.5" fill="#FF8FC7" stroke="#4D489E" stroke-width="3.5"/>
+
+        <!-- Silly straw-like nose/proboscis pointing left -->
+        <path d="M46 72 Q22 76 14 86 Q26 84 48 81 Z" fill="#FF9E6D" stroke="#4D489E" stroke-width="4" stroke-linejoin="round"/>
+
+        <!-- Head oval -->
+        <ellipse cx="82" cy="68" rx="38" ry="33" fill="url(#mosquitoLeftHead)" stroke="#4D489E" stroke-width="5"/>
+
+        <!-- Big googly eyes -->
+        <circle cx="67" cy="62" r="14.5" fill="#FFFFFF" stroke="#1D3557" stroke-width="3.5"/>
+        <circle cx="63" cy="62" r="7.5" fill="#1D3557"/>
+        <circle cx="60.5" cy="58.5" r="3" fill="#FFFFFF"/>
+
+        <circle cx="95" cy="61" r="15.5" fill="#FFFFFF" stroke="#1D3557" stroke-width="3.5"/>
+        <circle cx="91" cy="61" r="8" fill="#1D3557"/>
+        <circle cx="88.5" cy="57.5" r="3.2" fill="#FFFFFF"/>
+
+        <!-- Rosy cheeks -->
+        <ellipse cx="55" cy="79" rx="7" ry="4.5" fill="#FF9CD4" opacity="0.85"/>
+        <ellipse cx="105" cy="78" rx="7" ry="4.5" fill="#FF9CD4" opacity="0.85"/>
+
+        <!-- Cute tiny smile -->
+        <path d="M72 80 Q80 88 89 80" fill="none" stroke="#1D3557" stroke-width="3.8" stroke-linecap="round"/>
+      </g>
     </g>
   </g>
-  <rect id="word-safe-zone" x="56.32" y="110.08" width="143.36" height="87.04" rx="18" fill="none" opacity="0"/>
+  <rect id="word-safe-zone" x="56.32" y="110.08" width="143.36" height="87.04" opacity="0"/>
 </svg>

@@ -1,10 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
-  <title>Bubble Pop Burst</title>
-  <circle cx="128" cy="128" r="82" fill="none" stroke="#4BC4FF" stroke-width="8" stroke-dasharray="28 24" stroke-linecap="round"/>
-  <circle cx="44" cy="74" r="10" fill="#FF8FC7"/>
-  <circle cx="212" cy="76" r="9" fill="#FFD147"/>
-  <circle cx="52" cy="190" r="9" fill="#5FE3A1"/>
-  <circle cx="206" cy="184" r="11" fill="#4BC4FF"/>
-  <path d="M128 20l6 18 18 6-18 6-6 18-6-18-18-6 18-6z" fill="#FFD147"/>
-  <path d="M128 192l5 14 14 5-14 5-5 14-5-14-14-5 14-5z" fill="#FF8FC7"/>
+  <title>Bubble pop burst effect</title>
+  <defs>
+    <radialGradient id="popBurstDropBlue" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#4BC4FF"/>
+    </radialGradient>
+    <radialGradient id="popBurstDropPink" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FF8FC7"/>
+    </radialGradient>
+  </defs>
+  <g id="ring-fragments" fill="none" stroke-linecap="round">
+    <path d="M72 68 A82 82 0 0 1 136 46" stroke="#4BC4FF" stroke-width="8"/>
+    <path d="M180 64 A82 82 0 0 1 208 124" stroke="#FF8FC7" stroke-width="8"/>
+    <path d="M192 176 A82 82 0 0 1 132 210" stroke="#5FE3A1" stroke-width="8"/>
+    <path d="M78 194 A82 82 0 0 1 48 134" stroke="#FFD447" stroke-width="8"/>
+    <!-- Inner white burst dashes -->
+    <line x1="128" y1="68" x2="128" y2="90" stroke="#27AEF7" stroke-width="6"/>
+    <line x1="128" y1="166" x2="128" y2="188" stroke="#24C486" stroke-width="6"/>
+    <line x1="68" y1="128" x2="90" y2="128" stroke="#FFD447" stroke-width="6"/>
+    <line x1="166" y1="128" x2="188" y2="128" stroke="#FF8FC7" stroke-width="6"/>
+    <line x1="86" y1="86" x2="101" y2="101" stroke="#B18CFE" stroke-width="5.5"/>
+    <line x1="155" y1="155" x2="170" y2="170" stroke="#27AEF7" stroke-width="5.5"/>
+    <line x1="170" y1="86" x2="155" y2="101" stroke="#FFD447" stroke-width="5.5"/>
+    <line x1="101" y1="155" x2="86" y2="170" stroke="#FF8FC7" stroke-width="5.5"/>
+  </g>
+  <g id="droplets">
+    <circle cx="52" cy="54" r="10" fill="url(#popBurstDropBlue)" stroke="#27AEF7" stroke-width="2.5"/>
+    <circle cx="206" cy="48" r="9" fill="url(#popBurstDropPink)" stroke="#FF8FC7" stroke-width="2.5"/>
+    <circle cx="218" cy="170" r="11" fill="url(#popBurstDropBlue)" stroke="#27AEF7" stroke-width="2.5"/>
+    <circle cx="44" cy="186" r="9" fill="#5FE3A1" stroke="#24C486" stroke-width="2.5"/>
+    <circle cx="156" cy="24" r="7" fill="#FFD447"/>
+    <circle cx="98" cy="230" r="7.5" fill="#FF8FC7"/>
+    <circle cx="26" cy="112" r="6.5" fill="#B18CFE"/>
+    <circle cx="232" cy="110" r="6.5" fill="#5FE3A1"/>
+  </g>
+  <g id="sparkles">
+    <path d="M104 20 Q107 32 119 35 Q107 38 104 50 Q101 38 89 35 Q101 32 104 20 Z" fill="#FFD447"/>
+    <path d="M220 74 Q222.5 83 231.5 85.5 Q222.5 88 220 97 Q217.5 88 208.5 85.5 Q217.5 83 220 74 Z" fill="#4BC4FF"/>
+    <path d="M172 204 Q175 215 186 218 Q175 221 172 232 Q169 221 158 218 Q169 215 172 204 Z" fill="#FFD447"/>
+    <path d="M40 138 Q42.5 147 51.5 149.5 Q42.5 152 40 161 Q37.5 152 28.5 149.5 Q37.5 147 40 138 Z" fill="#FF8FC7"/>
+  </g>
 </svg>

@@ -1,22 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
-  <title>Twilight Pond Background</title>
+  <title>Twilight pond with soft moon, reeds, lily pads and fireflies</title>
   <defs>
-    <linearGradient id="bgPondSky" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#283566"/>
-      <stop offset="55%" stop-color="#43578E"/>
-      <stop offset="100%" stop-color="#2C496E"/>
+    <linearGradient id="bgTwilightPondSky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#27346B"/>
+      <stop offset="56%" stop-color="#43528F"/>
+      <stop offset="100%" stop-color="#5E6DA8"/>
     </linearGradient>
+    <linearGradient id="bgTwilightPondWater" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#354C7E"/>
+      <stop offset="100%" stop-color="#233763"/>
+    </linearGradient>
+    <radialGradient id="bgTwilightPondMoonGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF5C2" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#FFF5C2" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgTwilightPondFirefly" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF6A8" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#FFD447" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#FFD447" stop-opacity="0"/>
+    </radialGradient>
   </defs>
-  <rect width="1600" height="900" fill="url(#bgPondSky)"/>
-  <circle cx="1380" cy="150" r="56" fill="#FFF3B0" opacity="0.92"/>
-  <circle cx="1402" cy="140" r="48" fill="#2F3F73"/>
-  <rect y="740" width="1600" height="160" fill="#244B6E"/>
-  <ellipse cx="220" cy="820" rx="110" ry="26" fill="#3FA67E"/>
-  <ellipse cx="1360" cy="830" rx="120" ry="28" fill="#3FA67E"/>
-  <g fill="#FFE680" opacity="0.75">
-    <circle cx="140" cy="640" r="6"/>
-    <circle cx="1460" cy="620" r="7"/>
-    <circle cx="180" cy="240" r="4"/>
-    <circle cx="1220" cy="210" r="4"/>
+  <g id="sky">
+    <rect width="1600" height="900" fill="url(#bgTwilightPondSky)"/>
+    <!-- Soft stars near top -->
+    <circle cx="480" cy="78" r="3" fill="#FFF8D6" opacity="0.7"/>
+    <circle cx="720" cy="54" r="3.5" fill="#FFF8D6" opacity="0.75"/>
+    <circle cx="960" cy="86" r="2.8" fill="#FFF8D6" opacity="0.65"/>
+    <circle cx="1220" cy="64" r="3.2" fill="#FFF8D6" opacity="0.7"/>
+    <circle cx="1410" cy="118" r="3.5" fill="#FFF8D6" opacity="0.65"/>
+    <!-- Soft glowing crescent moon upper-left -->
+    <circle cx="210" cy="136" r="130" fill="url(#bgTwilightPondMoonGlow)"/>
+    <path d="M226 84 A56 56 0 1 0 226 188 A44 44 0 1 1 226 84 Z" fill="#FFF3B8"/>
+  </g>
+  <g id="distant-hills">
+    <path d="M0 680 Q380 620 790 676 Q1210 726 1600 656 L1600 740 L0 740 Z" fill="#324178" opacity="0.75"/>
+  </g>
+  <g id="pond">
+    <rect x="0" y="710" width="1600" height="190" fill="url(#bgTwilightPondWater)"/>
+    <!-- Calm moonlight ripples -->
+    <ellipse cx="210" cy="760" rx="68" ry="6" fill="#DCE8FF" opacity="0.2"/>
+    <ellipse cx="800" cy="788" rx="90" ry="5" fill="#B8D8FF" opacity="0.14"/>
+    <ellipse cx="1260" cy="756" rx="74" ry="5" fill="#B8D8FF" opacity="0.14"/>
+  </g>
+  <g id="lily-pads">
+    <!-- Left lily pad & pink lotus -->
+    <path d="M180 832 A74 28 0 1 0 288 818 L244 832 Z" fill="#3E9C7B"/>
+    <path d="M214 818 Q224 794 234 818 Q244 798 250 820 Q232 828 214 818 Z" fill="#FF9CD4"/>
+    <!-- Center-bottom subtle lily pad (survives portrait crop) -->
+    <path d="M740 854 A62 22 0 1 0 836 844 L796 854 Z" fill="#358E6F" opacity="0.9"/>
+    <!-- Right lily pads & lotus -->
+    <path d="M1260 836 A80 30 0 1 0 1378 820 L1330 836 Z" fill="#3E9C7B"/>
+    <path d="M1380 860 A58 20 0 1 0 1468 850 L1430 860 Z" fill="#2E7D63"/>
+    <path d="M1310 820 Q1322 794 1334 820 Q1346 800 1352 822 Q1332 830 1310 820 Z" fill="#FF9CD4"/>
+  </g>
+  <g id="reeds" fill="none" stroke-linecap="round">
+    <!-- Left reeds & cattails -->
+    <path d="M54 900 Q64 740 42 580" stroke="#223558" stroke-width="10"/>
+    <path d="M88 900 Q106 760 98 620" stroke="#2B426B" stroke-width="9"/>
+    <path d="M124 900 Q136 800 156 700" stroke="#223558" stroke-width="8"/>
+    <ellipse cx="98" cy="636" rx="10" ry="26" fill="#5A464C"/>
+    <ellipse cx="42" cy="596" rx="9" ry="24" fill="#5A464C"/>
+    <!-- Right reeds & cattails -->
+    <path d="M1546 900 Q1534 740 1556 575" stroke="#223558" stroke-width="10"/>
+    <path d="M1508 900 Q1490 760 1498 620" stroke="#2B426B" stroke-width="9"/>
+    <path d="M1470 900 Q1458 800 1438 710" stroke="#223558" stroke-width="8"/>
+    <ellipse cx="1498" cy="638" rx="10" ry="26" fill="#5A464C"/>
+  </g>
+  <g id="fireflies">
+    <circle cx="154" cy="580" r="28" fill="url(#bgTwilightPondFirefly)"/>
+    <circle cx="154" cy="580" r="5" fill="#FFFBE0"/>
+    <circle cx="236" cy="670" r="22" fill="url(#bgTwilightPondFirefly)"/>
+    <circle cx="236" cy="670" r="4" fill="#FFFBE0"/>
+    <circle cx="1436" cy="560" r="28" fill="url(#bgTwilightPondFirefly)"/>
+    <circle cx="1436" cy="560" r="5" fill="#FFFBE0"/>
+    <circle cx="1364" cy="654" r="22" fill="url(#bgTwilightPondFirefly)"/>
+    <circle cx="1364" cy="654" r="4" fill="#FFFBE0"/>
+    <circle cx="810" cy="816" r="18" fill="url(#bgTwilightPondFirefly)"/>
+    <circle cx="810" cy="816" r="3.5" fill="#FFFBE0"/>
   </g>
 </svg>

@@ -1,9 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
-  <title>Poof Cloud</title>
-  <g fill="#FFFFFF" stroke="#C8B6FF" stroke-width="6">
-    <circle cx="88" cy="142" r="46"/>
-    <circle cx="132" cy="102" r="54"/>
-    <circle cx="176" cy="142" r="44"/>
-    <circle cx="128" cy="162" r="48"/>
+  <title>Soft cartoon poof cloud effect</title>
+  <defs>
+    <radialGradient id="poofCloudFill" cx="44%" cy="38%" r="64%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="68%" stop-color="#F5F0FF"/>
+      <stop offset="100%" stop-color="#DFD3FF"/>
+    </radialGradient>
+    <filter id="poofCloudShadow" x="-14%" y="-14%" width="128%" height="132%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#7B61B8" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+  <g id="cloud" filter="url(#poofCloudShadow)">
+    <!-- Fluffy overlapping cloud puffs -->
+    <path d="M90 184 C60 184 40 162 44 134 C34 114 48 86 74 84 C84 54 122 44 148 64 C174 52 208 72 204 102 C226 116 222 154 196 166 C194 192 166 206 140 196 C122 206 100 198 90 184 Z" fill="url(#poofCloudFill)" stroke="#B8A3F2" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Floating mini pufflets -->
+    <circle cx="42" cy="64" r="14" fill="#FFFFFF" stroke="#C8B6FF" stroke-width="4"/>
+    <circle cx="216" cy="58" r="11" fill="#F7F2FF" stroke="#C8B6FF" stroke-width="3.5"/>
+    <circle cx="218" cy="196" r="13" fill="#FFFFFF" stroke="#C8B6FF" stroke-width="4"/>
+    <circle cx="48" cy="198" r="10" fill="#F7F2FF" stroke="#C8B6FF" stroke-width="3.5"/>
+  </g>
+  <g id="highlight">
+    <path d="M84 96 C92 78 112 72 130 78" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/>
+    <path d="M156 88 C172 86 184 98 184 112" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+    <!-- Tiny magic sparkles -->
+    <path d="M132 22 Q134 31 143 33 Q134 35 132 44 Q130 35 121 33 Q130 31 132 22 Z" fill="#FFD447"/>
+    <path d="M196 222 Q198 229 205 231 Q198 233 196 240 Q194 233 187 231 Q194 229 196 222 Z" fill="#FF8FC7"/>
+    <path d="M26 124 Q28 130 34 132 Q28 134 26 140 Q24 134 18 132 Q24 130 26 124 Z" fill="#4BC4FF"/>
   </g>
 </svg>

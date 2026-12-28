@@ -1,32 +1,38 @@
 {
   "sfx": {
     "hit-bubble": {
-      "src": "assets/audio/sfx-bubble-pop.mp3",
+      "src": "assets/audio/sfx-bubble-pop.ogg",
+      "srcAlt": "assets/audio/sfx-bubble-pop.mp3",
       "volume": 0.8,
       "synth": "pop"
     },
     "hit-mosquito": {
-      "src": "assets/audio/sfx-mosquito-squish.mp3",
+      "src": "assets/audio/sfx-mosquito-squish.ogg",
+      "srcAlt": "assets/audio/sfx-mosquito-squish.mp3",
       "volume": 0.8,
       "synth": "splat"
     },
     "hit-monster": {
-      "src": "assets/audio/sfx-monster-giggle.mp3",
+      "src": "assets/audio/sfx-monster-giggle.ogg",
+      "srcAlt": "assets/audio/sfx-monster-giggle.mp3",
       "volume": 0.8,
       "synth": "boing-giggle"
     },
     "wrong": {
-      "src": "assets/audio/sfx-wrong-boop.mp3",
+      "src": "assets/audio/sfx-wrong-boop.ogg",
+      "srcAlt": "assets/audio/sfx-wrong-boop.mp3",
       "volume": 0.6,
       "synth": "soft-boop"
     },
     "celebrate": {
-      "src": "assets/audio/sfx-celebrate.mp3",
+      "src": "assets/audio/sfx-celebrate.ogg",
+      "srcAlt": "assets/audio/sfx-celebrate.mp3",
       "volume": 0.8,
       "synth": "fanfare"
     },
     "ui-tap": {
-      "src": "assets/audio/sfx-ui-tap.mp3",
+      "src": "assets/audio/sfx-ui-tap.ogg",
+      "srcAlt": "assets/audio/sfx-ui-tap.mp3",
       "volume": 0.5,
       "synth": "click"
     }
@@ -35,13 +41,15 @@
     "default": "bgm-cheerful",
     "tracks": {
       "bgm-cheerful": {
-        "src": "assets/audio/bgm-cheerful-loop.mp3",
+        "src": "assets/audio/bgm-cheerful-loop.ogg",
+        "srcAlt": "assets/audio/bgm-cheerful-loop.mp3",
         "volume": 0.25,
         "loop": true,
         "synth": "none"
       },
       "bgm-gentle": {
-        "src": "assets/audio/bgm-gentle-loop.mp3",
+        "src": "assets/audio/bgm-gentle-loop.ogg",
+        "srcAlt": "assets/audio/bgm-gentle-loop.mp3",
         "volume": 0.22,
         "loop": true,
         "synth": "none"
