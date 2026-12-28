@@ -1,0 +1,40 @@
+{
+  "decks": [
+    {
+      "id": "cvc",
+      "label": "CVC Words",
+      "src": "data/decks/cvc.json"
+    },
+    {
+      "id": "sight",
+      "label": "Sight Words",
+      "src": "data/decks/sight.json"
+    },
+    {
+      "id": "animals",
+      "label": "Animals",
+      "src": "data/decks/animals.json"
+    },
+    {
+      "id": "colors",
+      "label": "Colors",
+      "src": "data/decks/colors.json"
+    },
+    {
+      "id": "nature",
+      "label": "Nature",
+      "src": "data/decks/nature.json"
+    }
+  ],
+  "mixed": {
+    "id": "mixed",
+    "label": "Mixed / Random",
+    "from": [
+      "cvc",
+      "sight",
+      "animals",
+      "colors",
+      "nature"
+    ]
+  }
+}

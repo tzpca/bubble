@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <title>Light aqua underwater ocean background</title>
+  <defs>
+    <linearGradient id="bgUnderwaterOceanWater" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#C8F5FF"/>
+      <stop offset="52%" stop-color="#9BE7FB"/>
+      <stop offset="100%" stop-color="#6DD2F2"/>
+    </linearGradient>
+    <linearGradient id="bgUnderwaterOceanRay" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="bgUnderwaterOceanSand" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFF0C2"/>
+      <stop offset="100%" stop-color="#F7DA94"/>
+    </linearGradient>
+  </defs>
+  <g id="water">
+    <rect width="1600" height="900" fill="url(#bgUnderwaterOceanWater)"/>
+    <!-- Gentle sunlit rays from surface -->
+    <polygon points="180,0 340,0 240,680 60,680" fill="url(#bgUnderwaterOceanRay)"/>
+    <polygon points="620,0 820,0 760,660 540,660" fill="url(#bgUnderwaterOceanRay)" opacity="0.65"/>
+    <polygon points="1180,0 1380,0 1480,680 1280,680" fill="url(#bgUnderwaterOceanRay)"/>
+  </g>
+  <g id="seabed">
+    <path d="M0 806 Q420 768 800 808 Q1180 848 1600 792 L1600 900 L0 900 Z" fill="url(#bgUnderwaterOceanSand)"/>
+  </g>
+  <g id="seaweed-and-coral">
+    <!-- Left mint seaweed & pastel coral -->
+    <path d="M74 860 Q48 780 82 710 Q108 650 76 590" fill="none" stroke="#24C486" stroke-width="20" stroke-linecap="round"/>
+    <path d="M126 868 Q150 798 122 732 Q104 686 128 648" fill="none" stroke="#5FE3A1" stroke-width="16" stroke-linecap="round"/>
+    <path d="M174 866 C174 824 198 814 202 842 C214 804 242 812 236 846 C254 826 274 844 260 868 Z" fill="#FF9CD4"/>
+    <!-- Center-bottom small pebble & shell (survives portrait crop) -->
+    <ellipse cx="760" cy="862" rx="26" ry="12" fill="#E8C980" opacity="0.7"/>
+    <path d="M820 868 Q836 842 852 868 Z" fill="#FF9E8A"/>
+    <!-- Right seaweed & coral -->
+    <path d="M1524 854 Q1550 774 1516 704 Q1490 644 1522 584" fill="none" stroke="#24C486" stroke-width="20" stroke-linecap="round"/>
+    <path d="M1470 862 Q1444 794 1472 728 Q1490 682 1466 644" fill="none" stroke="#5FE3A1" stroke-width="16" stroke-linecap="round"/>
+    <path d="M1344 862 C1344 820 1368 810 1372 838 C1384 800 1412 808 1406 842 C1424 822 1444 840 1430 864 Z" fill="#FF8C6B"/>
+  </g>
+  <g id="fish-and-bubbles">
+    <!-- Small friendly yellow fish upper-left edge -->
+    <g transform="translate(154 226)">
+      <polygon points="-24,0 -44,-14 -44,14" fill="#FFD447"/>
+      <ellipse cx="0" cy="0" rx="28" ry="18" fill="#FFD447"/>
+      <circle cx="12" cy="-3" r="3.5" fill="#1D3557"/>
+      <circle cx="13" cy="-4" r="1.2" fill="#FFFFFF"/>
+    </g>
+    <!-- Small friendly coral fish right edge -->
+    <g transform="translate(1456 320)">
+      <polygon points="24,0 44,-14 44,14" fill="#FF7857"/>
+      <ellipse cx="0" cy="0" rx="28" ry="18" fill="#FF7857"/>
+      <circle cx="-12" cy="-3" r="3.5" fill="#1D3557"/>
+      <circle cx="-13" cy="-4" r="1.2" fill="#FFFFFF"/>
+    </g>
+    <!-- Soft rising bubbles near sides -->
+    <circle cx="116" cy="490" r="14" fill="#FFFFFF" fill-opacity="0.45" stroke="#FFFFFF" stroke-width="2.5"/>
+    <circle cx="148" cy="430" r="9" fill="#FFFFFF" fill-opacity="0.45" stroke="#FFFFFF" stroke-width="2"/>
+    <circle cx="1480" cy="480" r="15" fill="#FFFFFF" fill-opacity="0.45" stroke="#FFFFFF" stroke-width="2.5"/>
+    <circle cx="1442" cy="418" r="10" fill="#FFFFFF" fill-opacity="0.45" stroke="#FFFFFF" stroke-width="2"/>
+    <circle cx="780" cy="84" r="11" fill="#FFFFFF" fill-opacity="0.4" stroke="#FFFFFF" stroke-width="2"/>
+  </g>
+</svg>

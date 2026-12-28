@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <title>Comical squished dizzy cartoon mosquito</title>
+  <defs>
+    <radialGradient id="mosquitoSquishedBody" cx="50%" cy="40%" r="62%">
+      <stop offset="0%" stop-color="#C2BDFF"/>
+      <stop offset="68%" stop-color="#8B84F2"/>
+      <stop offset="100%" stop-color="#6B64D6"/>
+    </radialGradient>
+    <linearGradient id="mosquitoSquishedWing" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.94"/>
+      <stop offset="100%" stop-color="#A8E4FF" stop-opacity="0.78"/>
+    </linearGradient>
+    <linearGradient id="mosquitoSquishedBelly" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F6F8FF"/>
+    </linearGradient>
+    <filter id="mosquitoSquishedShadow" x="-14%" y="-14%" width="128%" height="132%">
+      <feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#1D3557" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+  <g filter="url(#mosquitoSquishedShadow)">
+    <!-- Splayed-out comical wings -->
+    <g id="wings">
+      <ellipse cx="44" cy="96" rx="34" ry="17" transform="rotate(-24 44 96)" fill="url(#mosquitoSquishedWing)" stroke="#4BC4FF" stroke-width="4"/>
+      <ellipse cx="212" cy="96" rx="34" ry="17" transform="rotate(24 212 96)" fill="url(#mosquitoSquishedWing)" stroke="#4BC4FF" stroke-width="4"/>
+    </g>
+
+    <!-- Wiggly splayed legs below safe zone -->
+    <g id="legs" fill="none" stroke="#4D489E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M72 206 Q54 222 38 216"/>
+      <path d="M108 214 Q102 234 88 236"/>
+      <path d="M148 214 Q154 234 168 236"/>
+      <path d="M184 206 Q202 222 218 216"/>
+    </g>
+
+    <!-- Flattened wide squishy body -->
+    <g id="body">
+      <ellipse cx="128" cy="156" rx="108" ry="59" fill="url(#mosquitoSquishedBody)" stroke="#4D489E" stroke-width="5.5"/>
+      <!-- Plain pale belly patch keeping word safe zone completely clear -->
+      <rect x="49" y="105" width="158" height="97" rx="44" ry="44" fill="url(#mosquitoSquishedBelly)" stroke="#DDE2FF" stroke-width="3.5"/>
+    </g>
+
+    <!-- Squished comical head perched top-center, strictly above safe zone -->
+    <g id="face">
+      <!-- Bouncy bent antennae -->
+      <path d="M102 40 Q88 20 74 28" fill="none" stroke="#4D489E" stroke-width="4.2" stroke-linecap="round"/>
+      <circle cx="72" cy="29" r="5.5" fill="#FFD447" stroke="#4D489E" stroke-width="3"/>
+      <path d="M154 40 Q168 20 182 28" fill="none" stroke="#4D489E" stroke-width="4.2" stroke-linecap="round"/>
+      <circle cx="184" cy="29" r="5.5" fill="#FF8FC7" stroke="#4D489E" stroke-width="3"/>
+
+      <!-- Flattened head -->
+      <ellipse cx="128" cy="68" rx="48" ry="30" fill="#A6A0FA" stroke="#4D489E" stroke-width="5"/>
+
+      <!-- Clean concentric cartoon spiral dizzy eyes (NO X eyes) -->
+      <circle cx="106" cy="64" r="15" fill="#FFFFFF" stroke="#1D3557" stroke-width="3.2"/>
+      <path d="M106 64 C106 61.5 109 61.5 109 64 C109 67.5 103 68 102.5 64 C102 59 109.5 57.5 113 62 C116 66 111.5 72.5 105.5 72.5 C100 72.5 96.5 68 97.5 62.5" fill="none" stroke="#1D3557" stroke-width="2.6" stroke-linecap="round"/>
+
+      <circle cx="150" cy="64" r="15" fill="#FFFFFF" stroke="#1D3557" stroke-width="3.2"/>
+      <path d="M150 64 C150 61.5 147 61.5 147 64 C147 67.5 153 68 153.5 64 C154 59 146.5 57.5 143 62 C140 66 144.5 72.5 150.5 72.5 C156 72.5 159.5 68 158.5 62.5" fill="none" stroke="#1D3557" stroke-width="2.6" stroke-linecap="round"/>
+
+      <!-- Rosy cheeks -->
+      <ellipse cx="89" cy="77" rx="7" ry="4" fill="#FF9CD4" opacity="0.85"/>
+      <ellipse cx="167" cy="77" rx="7" ry="4" fill="#FF9CD4" opacity="0.85"/>
+
+      <!-- Silly wavy smile with tiny pink tongue -->
+      <path d="M116 82 Q122 87 128 82 Q134 87 140 82" fill="none" stroke="#1D3557" stroke-width="3.4" stroke-linecap="round"/>
+      <path d="M124 84 Q128 95 134 84 Z" fill="#FF8FC7" stroke="#1D3557" stroke-width="2.4" stroke-linejoin="round"/>
+    </g>
+
+    <!-- Little cartoon dizzy sparkles near top -->
+    <g id="highlight">
+      <path d="M128 10 Q130 18 138 20 Q130 22 128 30 Q126 22 118 20 Q126 18 128 10 Z" fill="#FFD447"/>
+      <circle cx="102" cy="18" r="4" fill="#4BC4FF"/>
+      <circle cx="154" cy="18" r="4" fill="#FF8FC7"/>
+    </g>
+  </g>
+  <rect id="word-safe-zone" x="56.32" y="110.08" width="143.36" height="87.04" opacity="0"/>
+</svg>

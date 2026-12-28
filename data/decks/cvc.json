@@ -1,0 +1,89 @@
+{
+  "id": "cvc",
+  "label": "CVC Words",
+  "ageBand": "5-6",
+  "kind": "word",
+  "displayCase": "upper",
+  "items": [
+    {
+      "id": "cat",
+      "text": "CAT",
+      "speak": "cat"
+    },
+    {
+      "id": "dog",
+      "text": "DOG",
+      "speak": "dog"
+    },
+    {
+      "id": "sun",
+      "text": "SUN",
+      "speak": "sun"
+    },
+    {
+      "id": "bug",
+      "text": "BUG",
+      "speak": "bug"
+    },
+    {
+      "id": "hat",
+      "text": "HAT",
+      "speak": "hat"
+    },
+    {
+      "id": "pig",
+      "text": "PIG",
+      "speak": "pig"
+    },
+    {
+      "id": "cup",
+      "text": "CUP",
+      "speak": "cup"
+    },
+    {
+      "id": "bed",
+      "text": "BED",
+      "speak": "bed"
+    },
+    {
+      "id": "fox",
+      "text": "FOX",
+      "speak": "fox"
+    },
+    {
+      "id": "map",
+      "text": "MAP",
+      "speak": "map"
+    },
+    {
+      "id": "hen",
+      "text": "HEN",
+      "speak": "hen"
+    },
+    {
+      "id": "bus",
+      "text": "BUS",
+      "speak": "bus"
+    },
+    {
+      "id": "jam",
+      "text": "JAM",
+      "speak": "jam"
+    },
+    {
+      "id": "log",
+      "text": "LOG",
+      "speak": "log"
+    },
+    {
+      "id": "mop",
+      "text": "MOP",
+      "speak": "mop"
+    },
+    {
+      "id": "van",
+      "text": "VAN",
+      "speak": "van"
+    }
+  ]
+}

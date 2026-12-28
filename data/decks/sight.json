@@ -1,0 +1,89 @@
+{
+  "id": "sight",
+  "label": "Sight Words",
+  "ageBand": "5-6",
+  "kind": "word",
+  "displayCase": "upper",
+  "items": [
+    {
+      "id": "the",
+      "text": "THE",
+      "speak": "the"
+    },
+    {
+      "id": "and",
+      "text": "AND",
+      "speak": "and"
+    },
+    {
+      "id": "play",
+      "text": "PLAY",
+      "speak": "play"
+    },
+    {
+      "id": "jump",
+      "text": "JUMP",
+      "speak": "jump"
+    },
+    {
+      "id": "look",
+      "text": "LOOK",
+      "speak": "look"
+    },
+    {
+      "id": "blue",
+      "text": "BLUE",
+      "speak": "blue"
+    },
+    {
+      "id": "star",
+      "text": "STAR",
+      "speak": "star"
+    },
+    {
+      "id": "fish",
+      "text": "FISH",
+      "speak": "fish"
+    },
+    {
+      "id": "come",
+      "text": "COME",
+      "speak": "come"
+    },
+    {
+      "id": "good",
+      "text": "GOOD",
+      "speak": "good"
+    },
+    {
+      "id": "see",
+      "text": "SEE",
+      "speak": "see"
+    },
+    {
+      "id": "you",
+      "text": "YOU",
+      "speak": "you"
+    },
+    {
+      "id": "can",
+      "text": "CAN",
+      "speak": "can"
+    },
+    {
+      "id": "big",
+      "text": "BIG",
+      "speak": "big"
+    },
+    {
+      "id": "run",
+      "text": "RUN",
+      "speak": "run"
+    },
+    {
+      "id": "fun",
+      "text": "FUN",
+      "speak": "fun"
+    }
+  ]
+}

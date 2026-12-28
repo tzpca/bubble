@@ -1,0 +1,375 @@
+/* Project Bubble — Design Tokens & Self-Hosted Fonts */
+
+@font-face {
+  font-family: "Fredoka";
+  src: url("../fonts/fredoka-latin-500-normal.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Fredoka";
+  src: url("../fonts/fredoka-latin-600-normal.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Fredoka";
+  src: url("../fonts/fredoka-latin-700-normal.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Nunito";
+  src: url("../fonts/nunito-latin-700-normal.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Nunito";
+  src: url("../fonts/nunito-latin-800-normal.woff2") format("woff2");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Nunito";
+  src: url("../fonts/nunito-latin-900-normal.woff2") format("woff2");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Baloo 2";
+  src: url("../fonts/baloo-2-latin-700-normal.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Baloo 2";
+  src: url("../fonts/baloo-2-latin-800-normal.woff2") format("woff2");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --ink: #1D3557;
+  --ink-soft: #486581;
+  --white: #FFFFFF;
+  --sky-top: #DFF4FF;
+  --sky-mid: #F3FBFF;
+  --cream-bot: #FFF8E6;
+
+  --blue: #27AEF7;
+  --blue-lip: #1282C4;
+  --coral: #FF7857;
+  --coral-lip: #D95335;
+  --mint: #24C486;
+  --mint-lip: #149663;
+  --green-play: #28C96D;
+  --green-play-lip: #15994E;
+  --sun: #FFD447;
+  --sun-lip: #DDA016;
+  --cloud: #E5EFF8;
+  --cloud-lip: #B6C9DB;
+  --focus-ring: #FF9F1C;
+
+  --radius-xl: 32px;
+  --radius-lg: 26px;
+  --radius-md: 18px;
+  --radius-pill: 999px;
+  --font-display: "Fredoka", "Baloo 2", "Varela Round", system-ui, -apple-system, sans-serif;
+  --font-body: "Nunito", "Fredoka", system-ui, -apple-system, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html, body {
+  width: 100%;
+  font-family: var(--font-display);
+  color: var(--ink);
+  overflow-x: hidden;
+}
+
+button, a {
+  font-family: inherit;
+  touch-action: manipulation;
+}
+
+button:focus-visible,
+a:focus-visible,
+[tabindex]:focus-visible {
+  outline: 4px solid var(--focus-ring);
+  outline-offset: 3px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Shared Customize / Settings Dialog */
+dialog.config-dialog {
+  margin: auto;
+  border: 4px solid #7ED4FC;
+  border-radius: 28px;
+  padding: 0;
+  width: min(680px, calc(100vw - 24px));
+  max-height: calc(100dvh - 28px);
+  background: linear-gradient(180deg, #FFFFFF 0%, #FFFDF7 100%);
+  color: var(--ink);
+  box-shadow: 0 10px 0 #47B4E8, 0 24px 48px rgba(29, 53, 87, 0.24);
+  overflow: hidden;
+}
+
+dialog.config-dialog::backdrop {
+  background: rgba(29, 53, 87, 0.45);
+  backdrop-filter: blur(4px);
+}
+
+.config-shell {
+  display: flex;
+  flex-direction: column;
+  max-height: calc(100dvh - 36px);
+}
+
+.config-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 16px 22px;
+  border-bottom: 2px solid #E2F2FC;
+  background: #F4FBFF;
+}
+
+.config-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.config-close-btn {
+  min-width: 48px;
+  min-height: 48px;
+  border-radius: var(--radius-pill);
+  border: 2px solid #CFEAF9;
+  background: #FFFFFF;
+  color: var(--ink);
+  font-size: 22px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.config-body {
+  padding: 16px 22px 20px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.config-section {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.config-label {
+  font-family: var(--font-body);
+  font-size: 16px;
+  font-weight: 900;
+  color: var(--ink-soft);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.option-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.option-pill {
+  min-height: 56px;
+  padding: 10px 16px;
+  border-radius: var(--radius-pill);
+  border: 2px solid #CFEAF9;
+  background: #F5FBFF;
+  color: var(--ink);
+  font-family: var(--font-display);
+  font-size: 17px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.12s ease, background 0.12s ease, border-color 0.12s ease;
+}
+
+.option-pill:hover {
+  background: #E8F6FF;
+}
+
+.option-pill[aria-pressed="true"] {
+  background: linear-gradient(180deg, #4BC4FF 0%, #1FA3EE 100%);
+  border-color: #1282C4;
+  color: #FFFFFF;
+  box-shadow: 0 4px 0 #1282C4;
+}
+
+.stepper-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.stepper-btn {
+  min-width: 56px;
+  min-height: 56px;
+  border-radius: var(--radius-pill);
+  border: 2px solid #7ED4FC;
+  background: #FFFFFF;
+  color: var(--ink);
+  font-size: 28px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 4px 0 #7ED4FC;
+}
+
+.stepper-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.stepper-value {
+  min-width: 48px;
+  text-align: center;
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.audio-toggles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.audio-toggle-pill {
+  min-height: 56px;
+  padding: 10px 18px;
+  border-radius: var(--radius-pill);
+  border: 2px solid #DDA016;
+  background: linear-gradient(180deg, #FFE169 0%, #FFD03B 100%);
+  color: var(--ink);
+  font-size: 17px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 4px 0 #DDA016;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.audio-toggle-pill[aria-pressed="false"] {
+  background: linear-gradient(180deg, #F0F5FA 0%, #DCE6F0 100%);
+  border-color: #B6C9DB;
+  box-shadow: 0 4px 0 #B6C9DB;
+  color: var(--ink-soft);
+}
+
+.audio-toggle-pill img {
+  width: 24px;
+  height: 24px;
+  display: block;
+}
+
+.config-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 14px 22px 18px;
+  border-top: 2px solid #E2F2FC;
+  background: #F4FBFF;
+}
+
+.config-footer-left {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.btn-chunky {
+  min-height: 56px;
+  padding: 10px 22px;
+  border-radius: var(--radius-pill);
+  border: none;
+  font-family: var(--font-display);
+  font-size: 19px;
+  font-weight: 700;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+
+.btn-chunky:active {
+  transform: translateY(3px);
+}
+
+.btn-chunky img {
+  width: 22px;
+  height: 22px;
+  display: block;
+}
+
+.btn-randomize {
+  background: linear-gradient(180deg, #FFE169 0%, #FFD03B 100%);
+  color: var(--ink);
+  box-shadow: 0 5px 0 #DDA016;
+}
+
+.btn-reset {
+  background: #FFFFFF;
+  color: var(--ink-soft);
+  border: 2px solid #CFEAF9;
+  box-shadow: 0 4px 0 #CFEAF9;
+}
+
+.btn-done {
+  background: linear-gradient(180deg, #42E084 0%, #20C266 100%);
+  color: #FFFFFF;
+  box-shadow: 0 5px 0 #15994E;
+  min-width: 124px;
+}
+
+@media (max-width: 540px) {
+  .config-header, .config-body, .config-footer {
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+  .option-pill {
+    min-height: 48px;
+    padding: 8px 14px;
+    font-size: 16px;
+  }
+}

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <title>Friendly teal cartoon monster</title>
+  <defs>
+    <radialGradient id="monsterTealBody" cx="42%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#8DF7D2"/>
+      <stop offset="56%" stop-color="#38D4A4"/>
+      <stop offset="100%" stop-color="#1EA884"/>
+    </radialGradient>
+    <linearGradient id="monsterTealBelly" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F2FFF9"/>
+    </linearGradient>
+    <filter id="monsterTealShadow" x="-14%" y="-14%" width="128%" height="132%">
+      <feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#116650" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <g filter="url(#monsterTealShadow)">
+    <!-- Bouncy bobble antennae -->
+    <g id="antennae">
+      <path d="M96 46 Q86 24 72 24" fill="none" stroke="#147A5E" stroke-width="5.5" stroke-linecap="round"/>
+      <circle cx="70" cy="24" r="11" fill="#FF8FC7" stroke="#147A5E" stroke-width="4.5"/>
+      <circle cx="67" cy="21" r="3" fill="#FFFFFF" opacity="0.8"/>
+
+      <path d="M160 46 Q170 24 184 24" fill="none" stroke="#147A5E" stroke-width="5.5" stroke-linecap="round"/>
+      <circle cx="186" cy="24" r="11" fill="#FFD447" stroke="#147A5E" stroke-width="4.5"/>
+      <circle cx="183" cy="21" r="3" fill="#FFFFFF" opacity="0.8"/>
+    </g>
+
+    <!-- Stubby feet & cheerful little arms -->
+    <g id="limbs">
+      <ellipse cx="88" cy="228" rx="24" ry="15" fill="#1EA884" stroke="#147A5E" stroke-width="5"/>
+      <ellipse cx="168" cy="228" rx="24" ry="15" fill="#1EA884" stroke="#147A5E" stroke-width="5"/>
+      <path d="M46 130 C22 126 16 146 30 160 C40 170 52 162 54 150 Z" fill="#38D4A4" stroke="#147A5E" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M210 130 C234 126 240 146 226 160 C216 170 204 162 202 150 Z" fill="#38D4A4" stroke="#147A5E" stroke-width="5" stroke-linejoin="round"/>
+    </g>
+
+    <!-- Rounded bouncy body -->
+    <g id="body">
+      <path d="M128 38 C178 38 214 76 214 144 C214 206 186 226 128 226 C70 226 42 206 42 144 C42 76 78 38 128 38 Z" fill="url(#monsterTealBody)" stroke="#147A5E" stroke-width="5.5"/>
+      <!-- Cute hair tuft -->
+      <path d="M118 40 Q128 22 138 40" fill="#38D4A4" stroke="#147A5E" stroke-width="4.5" stroke-linejoin="round"/>
+      <!-- Plain pale rounded belly patch covering the full word safe zone -->
+      <rect x="50" y="125" width="156" height="87" rx="40" ry="40" fill="url(#monsterTealBelly)" stroke="#CCF5E6" stroke-width="3.5"/>
+    </g>
+
+    <!-- Friendly face in upper half -->
+    <g id="face">
+      <circle cx="98" cy="84" r="15.5" fill="#FFFFFF" stroke="#1D3557" stroke-width="3.5"/>
+      <circle cx="100" cy="84" r="8" fill="#1D3557"/>
+      <circle cx="97" cy="80.5" r="3.2" fill="#FFFFFF"/>
+
+      <circle cx="158" cy="84" r="15.5" fill="#FFFFFF" stroke="#1D3557" stroke-width="3.5"/>
+      <circle cx="156" cy="84" r="8" fill="#1D3557"/>
+      <circle cx="153" cy="80.5" r="3.2" fill="#FFFFFF"/>
+
+      <!-- Rosy cheeks -->
+      <ellipse cx="75" cy="99" rx="9" ry="5.5" fill="#FF9CD4" opacity="0.85"/>
+      <ellipse cx="181" cy="99" rx="9" ry="5.5" fill="#FF9CD4" opacity="0.85"/>
+
+      <!-- Warm curved smile -->
+      <path d="M107 104 Q128 120 149 104" fill="none" stroke="#1D3557" stroke-width="5" stroke-linecap="round"/>
+    </g>
+  </g>
+  <rect id="word-safe-zone" x="56.32" y="130.56" width="143.36" height="76.8" opacity="0"/>
+</svg>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 128">
+  <title>Circling cartoon dizzy stars and spirals</title>
+  <defs>
+    <linearGradient id="dizzyStarsGold" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFE675"/>
+      <stop offset="100%" stop-color="#FFC42E"/>
+    </linearGradient>
+  </defs>
+  <g id="orbit">
+    <ellipse cx="128" cy="68" rx="94" ry="30" fill="none" stroke="#B18CFE" stroke-width="4" stroke-dasharray="12 10" stroke-linecap="round" opacity="0.75"/>
+  </g>
+  <g id="stars">
+    <!-- Left big gold star -->
+    <path d="M44 46 L49 58 L62 59 L52 67 L55 80 L44 73 L33 80 L36 67 L26 59 L39 58 Z" fill="url(#dizzyStarsGold)" stroke="#D88E0B" stroke-width="3.2" stroke-linejoin="round"/>
+    <!-- Top center gold star -->
+    <path d="M128 14 L133.5 27 L148 28.5 L137 37.5 L140.5 52 L128 44 L115.5 52 L119 37.5 L108 28.5 L122.5 27 Z" fill="url(#dizzyStarsGold)" stroke="#D88E0B" stroke-width="3.2" stroke-linejoin="round"/>
+    <!-- Right coral-pink star -->
+    <path d="M212 46 L217 58 L230 59 L220 67 L223 80 L212 73 L201 80 L204 67 L194 59 L207 58 Z" fill="#FF9CD4" stroke="#D9538F" stroke-width="3.2" stroke-linejoin="round"/>
+    <!-- Bottom front sky star -->
+    <path d="M150 78 L154 87 L164 88 L156.5 94.5 L159 104 L150 99 L141 104 L143.5 94.5 L136 88 L146 87 Z" fill="#4BC4FF" stroke="#1282C4" stroke-width="3" stroke-linejoin="round"/>
+  </g>
+  <g id="spirals" fill="none" stroke-linecap="round">
+    <path d="M88 86 a3 3 0 1 1 4 3 a7 7 0 1 1 -9 -5 a11 11 0 1 1 13 8" stroke="#FF7857" stroke-width="3.5"/>
+    <path d="M178 36 a2.5 2.5 0 1 0 -3 2.5 a6 6 0 1 0 8 -4 a9.5 9.5 0 1 0 -11 6.5" stroke="#24C486" stroke-width="3.5"/>
+  </g>
+</svg>

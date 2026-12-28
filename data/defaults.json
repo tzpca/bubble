@@ -1,0 +1,45 @@
+{
+  "settings": {
+    "theme": "pop-bubbles",
+    "background": "theme",
+    "speed": "slow",
+    "count": 5,
+    "deck": "cvc",
+    "promptMode": "show-speak",
+    "roundLength": 8,
+    "sfx": true,
+    "voice": true,
+    "music": true,
+    "ageBand": "5-6"
+  },
+  "speed": {
+    "slow": {
+      "label": "Slow",
+      "multiplier": 0.7
+    },
+    "medium": {
+      "label": "Medium",
+      "multiplier": 1
+    },
+    "fast": {
+      "label": "Fast",
+      "multiplier": 1.4
+    }
+  },
+  "count": {
+    "min": 3,
+    "max": 10
+  },
+  "roundLengths": [
+    5,
+    8,
+    10,
+    "endless"
+  ],
+  "fairness": {
+    "maxTargetGapMs": 2500,
+    "minTargetOnScreen": 1
+  },
+  "reducedMotionMultiplier": 0.5,
+  "storageKey": "bubble.settings.v1"
+}

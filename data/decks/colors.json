@@ -1,0 +1,59 @@
+{
+  "id": "colors",
+  "label": "Colors",
+  "ageBand": "5-6",
+  "kind": "word",
+  "displayCase": "upper",
+  "items": [
+    {
+      "id": "red",
+      "text": "RED",
+      "speak": "red"
+    },
+    {
+      "id": "blue",
+      "text": "BLUE",
+      "speak": "blue"
+    },
+    {
+      "id": "green",
+      "text": "GREEN",
+      "speak": "green"
+    },
+    {
+      "id": "pink",
+      "text": "PINK",
+      "speak": "pink"
+    },
+    {
+      "id": "yellow",
+      "text": "YELLOW",
+      "speak": "yellow"
+    },
+    {
+      "id": "black",
+      "text": "BLACK",
+      "speak": "black"
+    },
+    {
+      "id": "white",
+      "text": "WHITE",
+      "speak": "white"
+    },
+    {
+      "id": "brown",
+      "text": "BROWN",
+      "speak": "brown"
+    },
+    {
+      "id": "orange",
+      "text": "ORANGE",
+      "speak": "orange"
+    },
+    {
+      "id": "purple",
+      "text": "PURPLE",
+      "speak": "purple"
+    }
+  ]
+}
