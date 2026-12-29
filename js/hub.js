@@ -5,6 +5,7 @@ import { loadRegistries } from "./engine/registry.js";
 import { loadStoredSettings, saveStoredSettings } from "./engine/settings.js";
 import { createAudioManager } from "./engine/audio.js";
 import { createConfigPanel } from "./engine/ui/config-panel.js";
+import { REACT_DURATION_MS, REACT_SPRITE, createHubCharacterState, triggerReaction, resetReaction } from "./hub-character.js";
 
 const AGE_CONFIG = {
   "1-2": {
@@ -274,4 +275,43 @@ async function initHub() {
   renderAgeState("5-6");
 }
 
+function initHubCharacter() {
+  const mascot = document.getElementById("hubMascot");
+  const img = mascot ? mascot.querySelector(".hub-mascot-img") : null;
+  if (!mascot || !img) return;
+
+  let state = createHubCharacterState();
+  let timer = null;
+
+  // Warm the reaction sprite so swapping does not flash an empty image.
+  const preload = new Image();
+  preload.src = REACT_SPRITE;
+
+  function render() {
+    mascot.setAttribute("data-mood", state.mood);
+    if (img.getAttribute("src") !== state.sprite) {
+      img.setAttribute("src", state.sprite);
+    }
+  }
+
+  // Native buttons generate a click for pointer, touch, Enter and Space.
+  mascot.addEventListener("click", (event) => {
+    // Keep the hero stage from navigating to the game.
+    event.stopPropagation();
+    state = triggerReaction(state);
+    if (timer !== null) clearTimeout(timer);
+    render();
+    mascot.classList.remove("is-reacting");
+    void mascot.offsetWidth;
+    mascot.classList.add("is-reacting");
+    timer = setTimeout(() => {
+      timer = null;
+      state = resetReaction(state);
+      mascot.classList.remove("is-reacting");
+      render();
+    }, REACT_DURATION_MS);
+  });
+}
+
+initHubCharacter();
 initHub();
