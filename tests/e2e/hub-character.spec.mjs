@@ -1,6 +1,6 @@
 import { test, expect } from "@playwright/test";
 
-// Black-box E2E tests derived from specs/002-hub-animated-character.md (AC-2..AC-5).
+// Black-box E2E tests derived from specs/archive/002-hub-animated-character.md (AC-2..AC-5).
 // Owner: @Test
 
 const MASCOT = '[data-testid="hub-mascot"]';

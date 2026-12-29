@@ -34,7 +34,7 @@ npm run test:e2e
 
 ## Project documents
 
-- `DESIGN.md`: living design document (owned by `@Code Planner`)
+- `DESIGN.md`: compact design guardrails (owned by `@Code Planner`)
 - `CREDITS.md`: source and licence attribution for all shipped assets
 - `AGENTS.md`: project rules for agents working in this repository
-- `specs/`: per-feature implementation specs
+- `specs/`: active per-feature implementation specs and `specs/TEMPLATE.md`; merged specs are in `specs/archive/`
