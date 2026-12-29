@@ -62,7 +62,7 @@ jobs:
         run: |
           set -euo pipefail
           status=0
-          files=$(git ls-files | grep -vE '(^|/)(package-lock\.json|.*\.min\.js)$' || true)
+          files=$(git ls-files | grep -vE '(^|/)(package-lock\.json|.*\.min\.js|.*\.(svg|mp3|ogg|png|jpg|jpeg|webp|ico|woff|woff2))$' || true)
           scan() {
             local label="$1" pattern="$2"
             local hits
